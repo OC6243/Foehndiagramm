@@ -12,7 +12,7 @@ ins Repository, die Seite liest diese Dateien direkt.
 - **Ausgewählte Stationen** – Auswahl der wichtigsten Startplätze und Stationen
 - **Föhnprognose**
 - **Live-Tracking** – Links zu XContest und Burnair
-- **Einstellungen** – *Konfigurieren* (Stationspaare, Startansicht der Karte, Auswahl und Reihenfolge der „Ausgewählten Stationen“, Konfiguration herunterladen und hochladen) und *Zoomstufe* (3 Schriftgrößen)
+- **Einstellungen** (im Menü aufklappbar) – *Konfigurieren* (Stationspaare, Startansicht der Karte, Auswahl und Reihenfolge der „Ausgewählten Stationen“, Konfiguration herunterladen und hochladen) und *Zoomstufe* (3 Schriftgrößen)
 
 ## Aufbau
 
@@ -30,6 +30,8 @@ ins Repository, die Seite liest diese Dateien direkt.
 ### Einstellungen der Besucher
 
 Alle Einstellungen werden ausschließlich im Browser des Besuchers gespeichert (Local Storage, Schlüssel `tolwind-config-v1`), nicht auf dem Server. Standard ist die bisherige Ansicht. Beim ersten Besuch erscheint ein Hinweisfeld (keine Cookies, lokale Speicherung), das sich mit „Nicht mehr anzeigen“ dauerhaft ausblenden lässt. Die Datenschutz-Erklärung im Impressum nennt den lokalen Speicher ebenfalls.
+
+**Profile:** Unten auf der Seite *Konfigurieren* lässt sich ein weiteres Einstellungsprofil anlegen (max. 10). Beim ersten zusätzlichen Profil muss die bisherige Konfiguration zuerst benannt werden; danach klappt sie zu und das neue Profil (Standardwerte, Name „Profil N“) ist geöffnet. Ab zwei Profilen erscheint oben *Konfiguration wählen*; Profile lassen sich umbenennen und löschen. Jedes Profil hat eigene Stationspaare, Kartenansicht, Stationsauswahl und Zoomstufe. Gespeichertes Format: `{active, profiles:[…]}`; ältere Einzel-Konfigurationen werden automatisch zu „Profil 1“ migriert. Export/Import (Version 2) enthält alle Profile; Version-1-Dateien werden weiter gelesen.
 
 **Wichtig:** Der Ordner `data/` wird von der Action laufend überschrieben. Beim
 Einspielen einer neuen `index.html` diesen Ordner nicht anfassen.
