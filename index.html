@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#E9EDEC">
 <script>
   /* Gespeicherte Zoomstufe vor dem ersten Zeichnen setzen (kein Springen der Größe) */
-  (function(){ try { var c = JSON.parse(localStorage.getItem("tolwind-config-v1") || "{}"); var z = parseInt(c && c.zoomLevel, 10); if (z === 2 || z === 3) document.documentElement.setAttribute("data-zs", String(z)); } catch (e) { /* ignorieren */ } })();
+  (function(){ try { var c = JSON.parse(localStorage.getItem("tolwind-config-v1") || "{}"); var p = c; if (c && Array.isArray(c.profiles) && c.profiles.length) { p = c.profiles[0]; for (var i = 0; i < c.profiles.length; i++) if (c.profiles[i] && c.profiles[i].id === c.active) p = c.profiles[i]; } var z = parseInt(p && p.zoomLevel, 10); if (z === 2 || z === 3) document.documentElement.setAttribute("data-zs", String(z)); } catch (e) { /* ignorieren */ } })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -630,17 +630,49 @@
   .error{ color:var(--alert); }
 
   /* ===== Einstellungen / Zoomstufen / Hinweisfeld ===== */
-  .menu-group-label{
-    margin-top:6px; padding:10px 12px 4px; border-top:1px solid var(--hairline);
-    font-family:'IBM Plex Mono', monospace; font-size:calc(11px * var(--fs)); letter-spacing:.12em;
-    text-transform:uppercase; color:var(--muted);
-  }
+  .menu-item.menu-group{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:6px; border-top:1px solid var(--hairline); border-radius:0 0 8px 8px; padding-top:12px; }
+  .menu-chev::after{ content:'▾'; font-size:12px; color:var(--muted); }
+  .menu-item.menu-group.open .menu-chev::after{ content:'▴'; }
   .menu-item.sub{ padding-left:26px; }
 
   /* Größere Zoomstufen auf schmalen Bildschirmen: QNH/QFF-Umschalter über das Diagramm statt über den Titel */
   @media (max-width:600px){
     html[data-zs="2"] .qq-ctl, html[data-zs="3"] .qq-ctl{ position:static; justify-content:flex-end; margin:-4px 0 12px; }
     html[data-zs="2"] .qq-pop, html[data-zs="3"] .qq-pop{ top:112px; }
+  }
+  .section.op-raise{ z-index:60; }  /* offene Auswahlliste liegt über den folgenden Kacheln */
+  .cfg-select{
+    width:100%; font-family:'IBM Plex Sans', sans-serif; font-size:max(16px, calc(14.5px * var(--fs))); color:var(--ink);
+    padding:12px 14px; border:1px solid var(--hairline); border-radius:10px; background:var(--panel);
+  }
+  .prof-card{ margin-top:19.2px; background:var(--panel); border:1px solid var(--hairline); border-radius:16px; overflow:visible; }
+  .prof-card.active{ border:2px solid var(--cool); background:rgba(62,110,142,0.07); }
+  .prof-head{
+    width:100%; display:flex; align-items:center; gap:10px; text-align:left; cursor:pointer;
+    background:none; border:none; padding:14px 16px; border-radius:14px; color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+  }
+  .prof-head:hover{ background:rgba(62,110,142,0.06); }
+  .prof-head:focus-visible{ outline:2px solid var(--cool); outline-offset:-2px; }
+  .prof-name{ font-weight:700; font-size:calc(17px * var(--fs)); overflow-wrap:anywhere; }
+  .prof-badge{ font-size:calc(11px * var(--fs)); font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#fff; background:var(--cool); border-radius:20px; padding:3px 9px; }
+  .prof-chev{ margin-left:auto; }
+  .prof-chev::after{ content:'▾'; color:var(--muted); }
+  .prof-head[aria-expanded="true"] .prof-chev::after{ content:'▴'; }
+  .prof-body{ padding:0 12px 14px; }
+  .prof-body[hidden]{ display:none; }
+  .prof-body > div > .section:first-of-type, .prof-body #cfgProfActions + .section{ margin-top:10px; }
+  .prof-actions{ display:flex; flex-wrap:wrap; gap:10px; padding:4px 4px 0; }
+  .prof-actions[hidden]{ display:none; }
+  #nameOverlay{ align-items:center; }
+  .name-box{ animation:nameIn .28s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes nameIn{ from{ opacity:0; transform:scale(.9); } to{ opacity:1; transform:none; } }
+  @media (prefers-reduced-motion:reduce){ .name-box{ animation:none; } }
+  .name-box p{ margin:8px 0 14px; color:var(--muted); }
+  .name-label{ display:block; font-weight:600; margin-bottom:6px; font-size:calc(14px * var(--fs)); }
+  .name-box input[type="text"]{
+    width:100%; font-family:'IBM Plex Sans', sans-serif; font-size:16px; padding:12px 14px;
+    border:2px solid var(--cool); border-radius:10px; color:var(--ink); background:#fff;
   }
   .cfg-help{ margin:2px 0 14px; font-size:calc(13.5px * var(--fs)); line-height:1.55; color:var(--muted); }
   .cfg-help b{ color:var(--ink); }
@@ -805,9 +837,11 @@
             <button class="menu-item" data-page="selected">Ausgewählte Stationen</button>
             <button class="menu-item" data-page="foehnprognose">Föhnprognose</button>
             <button class="menu-item" data-page="livetracking">Live-Tracking</button>
-            <div class="menu-group-label">Einstellungen</div>
-            <button class="menu-item sub" data-page="settings">Konfigurieren</button>
-            <button class="menu-item sub" data-page="zoom">Zoomstufe</button>
+            <button type="button" class="menu-item menu-group" id="menuSettingsBtn" aria-expanded="false" aria-controls="menuSettingsSub"><span>Einstellungen</span><span class="menu-chev" aria-hidden="true"></span></button>
+            <div id="menuSettingsSub" hidden>
+              <button class="menu-item sub" data-page="settings">Konfigurieren</button>
+              <button class="menu-item sub" data-page="zoom">Zoomstufe</button>
+            </div>
           </div>
         </div>
       </div>
@@ -894,6 +928,17 @@
     </div>
 
     <div id="page-settings" style="display:none;">
+      <div class="section" id="cfgChooser" hidden>
+        <h2>Konfiguration wählen</h2>
+        <p class="cfg-help">Die gewählte Konfiguration gilt für die ganze Seite (Föhndiagramm, Live-Windwerte, Ausgewählte Stationen, Zoomstufe).</p>
+        <select class="cfg-select" id="cfgSelect" aria-label="Konfiguration wählen"></select>
+      </div>
+      <div id="cfgProfiles"></div>
+      <div id="cfgBodyHome"><div id="cfgProfileBody">
+      <div class="prof-actions" id="cfgProfActions" hidden>
+        <button type="button" class="cfg-btn" id="cfgProfRename">Name ändern</button>
+        <button type="button" class="cfg-btn danger" id="cfgProfDelete">Dieses Profil löschen</button>
+      </div>
       <div class="section">
         <h2>Föhndiagramm</h2>
         <p class="cfg-help">Wähle, welche Stationspaare im Reiter <b>Föhndiagramm</b> angezeigt werden. Die Nummer zeigt die Reihenfolge. Standard sind Bozen – Innsbruck und Eyrs – Landeck. Schwellenwerte gibt es nur für Bozen – Innsbruck, bei den anderen Paaren sind sie noch nicht bekannt.</p>
@@ -916,6 +961,7 @@
         <p class="cfg-help">Wähle, welche Stationen im Reiter <b>Ausgewählte Stationen</b> erscheinen (Südtirol und Zusatzstationen). Die Nummer zeigt die Reihenfolge.</p>
         <div id="cfgStationsPicker"></div>
       </div>
+      </div></div>
 
       <div class="section">
         <h2>Konfiguration herunterladen</h2>
@@ -944,12 +990,20 @@
         <div class="cfg-actions" style="margin-top:18px;"><button type="button" class="cfg-btn danger" id="cfgResetAll">Alle Einstellungen zurücksetzen</button></div>
         <p class="cfg-status" id="cfgResetStatus" aria-live="polite"></p>
       </div>
+
+      <div class="section">
+        <h2>Weiteres Einstellungsprofil</h2>
+        <p class="cfg-help">Mit mehreren Profilen kannst du z. B. verschiedene Stationsauswahlen oder Kartenansichten getrennt speichern und zwischen ihnen wechseln. Ein neues Profil startet mit den Standardeinstellungen.</p>
+        <div class="cfg-actions"><button type="button" class="cfg-btn primary" id="cfgNewProfile">Weiteres Einstellungsprofil erstellen</button></div>
+        <p class="cfg-status" id="cfgNewProfileStatus" aria-live="polite"></p>
+      </div>
     </div>
 
     <div id="page-zoom" style="display:none;">
       <div class="section">
         <h2>Zoomstufe</h2>
         <p class="cfg-help">Wähle, wie groß Schrift und Symbole dargestellt werden. <b>Stufe 1</b> entspricht der bisherigen Darstellung, <b>Stufe 3</b> ist am größten und besonders gut lesbar.</p>
+        <p class="cfg-help" id="zsProfile" hidden></p>
         <div class="zs-options" id="zsOptions" role="radiogroup" aria-label="Zoomstufe"></div>
         <p class="cfg-status" id="zsStatus" aria-live="polite"></p>
       </div>
@@ -1069,6 +1123,23 @@
     </div>
   </div>
 
+  <div class="impressum-overlay" id="nameOverlay" aria-hidden="true">
+    <div class="impressum-box name-box" role="dialog" aria-modal="true" aria-labelledby="nameTitle">
+      <button type="button" class="impressum-close" id="nameClose" aria-label="Schließen">×</button>
+      <h2 id="nameTitle">Konfiguration benennen</h2>
+      <p id="nameText"></p>
+      <form id="nameForm" autocomplete="off" novalidate>
+        <label class="name-label" for="nameInput">Name der Konfiguration</label>
+        <input type="text" id="nameInput" maxlength="40" aria-describedby="nameErr">
+        <p class="cfg-status err" id="nameErr" aria-live="polite"></p>
+        <div class="cfg-actions">
+          <button type="submit" class="cfg-btn green" id="nameSave">Speichern</button>
+          <button type="button" class="cfg-btn" id="nameCancel">Abbrechen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <div class="hint-banner" id="hintBanner" role="dialog" aria-labelledby="hintTitle" hidden>
     <div class="hint-head">
       <img class="hint-logo" src="./logo-flieger.png" alt="">
@@ -1127,19 +1198,60 @@
 
   /* ---------- Einstellungen (nur lokal im Browser gespeichert) ---------- */
   var CFG_KEY = 'tolwind-config-v1';
+  var PROFILE_KEYS = ['foehnPairs', 'selectedStations', 'mapView', 'zoomLevel'];  // gelten je Profil
+  var MAX_PROFILES = 10;
   var Cfg = (function(){
-    var data = {};
+    var data = {};   // { hintHidden, active: id, profiles: [ { id, name, foehnPairs, selectedStations, mapView, zoomLevel } ] }
     try {
       var raw = localStorage.getItem(CFG_KEY);
       if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) data = parsed; }
     } catch (e) { data = {}; }
+    function isObj(o){ return o && typeof o === 'object' && !Array.isArray(o); }
+    function normalize(){
+      // Älteres Format (eine einzige, flache Konfiguration) wird zu Profil 1
+      if (!Array.isArray(data.profiles) || !data.profiles.length) {
+        var p = { id: 'p1', name: '' };
+        PROFILE_KEYS.forEach(function(k){ if (data[k] !== undefined && data[k] !== null) p[k] = data[k]; delete data[k]; });
+        data.profiles = [p];
+      }
+      var seen = {};
+      data.profiles = data.profiles.filter(isObj).slice(0, MAX_PROFILES);
+      if (!data.profiles.length) data.profiles = [{ id: 'p1', name: '' }];
+      data.profiles.forEach(function(p, i){
+        if (typeof p.id !== 'string' || !p.id || seen[p.id]) p.id = 'p' + (i + 1) + '_' + Math.random().toString(36).slice(2, 6);
+        seen[p.id] = true;
+        if (typeof p.name !== 'string') p.name = '';
+      });
+      if (typeof data.active !== 'string' || !seen[data.active]) data.active = data.profiles[0].id;
+    }
+    normalize();
+    function active(){ for (var i = 0; i < data.profiles.length; i++) if (data.profiles[i].id === data.active) return data.profiles[i]; return data.profiles[0]; }
     function persist(){ try { localStorage.setItem(CFG_KEY, JSON.stringify(data)); return true; } catch (e) { return false; } }
+    function isP(k){ return PROFILE_KEYS.indexOf(k) !== -1; }
+    function newId(){ return 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
     return {
-      get: function(k, d){ return (data[k] === undefined || data[k] === null) ? d : data[k]; },
-      set: function(k, v){ data[k] = v; return persist(); },
-      remove: function(k){ delete data[k]; return persist(); },
-      clear: function(){ data = {}; try { localStorage.removeItem(CFG_KEY); } catch (e) { /* ignorieren */ } },
-      replace: function(obj){ data = obj; return persist(); }
+      get: function(k, d){ var v = (isP(k) ? active() : data)[k]; return (v === undefined || v === null) ? d : v; },
+      set: function(k, v){ (isP(k) ? active() : data)[k] = v; return persist(); },
+      remove: function(k){ delete (isP(k) ? active() : data)[k]; return persist(); },
+      clear: function(){ data = {}; try { localStorage.removeItem(CFG_KEY); } catch (e) { /* ignorieren */ } normalize(); },
+      list: function(){ return data.profiles.map(function(p){ return { id: p.id, name: p.name, active: p.id === data.active }; }); },
+      activeId: function(){ return active().id; },
+      setActive: function(id){ for (var i = 0; i < data.profiles.length; i++) if (data.profiles[i].id === id) { data.active = id; return persist(); } return false; },
+      add: function(name){ var id = newId(); data.profiles.push({ id: id, name: name }); data.active = id; persist(); return id; },
+      rename: function(id, name){ for (var i = 0; i < data.profiles.length; i++) if (data.profiles[i].id === id) { data.profiles[i].name = name; return persist(); } return false; },
+      removeProfile: function(id){
+        if (data.profiles.length < 2) return false;
+        data.profiles = data.profiles.filter(function(p){ return p.id !== id; });
+        if (data.active === id) data.active = data.profiles[0].id;
+        return persist();
+      },
+      rawProfiles: function(){ return JSON.parse(JSON.stringify(data.profiles)); },
+      activeIndex: function(){ for (var i = 0; i < data.profiles.length; i++) if (data.profiles[i].id === data.active) return i; return 0; },
+      replaceProfiles: function(arr, activeIdx){
+        data.profiles = arr.map(function(p, i){ var o = { id: 'p' + (i + 1) }; for (var k in p) if (hasOwn(p, k)) o[k] = p[k]; return o; });
+        data.active = data.profiles[Math.max(0, Math.min(activeIdx || 0, data.profiles.length - 1))].id;
+        return persist();
+      }
     };
   })();
 
@@ -1153,17 +1265,19 @@
     bruneckLienz:   { left: 'Bruneck', right: 'Lienz',     thresholds: false, note: 'West–Ost, ohne Schwellen' }
   };
   var PAIR_KEYS_DEFAULT = ['bozenInnsbruck', 'eyrsLandeck'];
-  function getPairKeys(){
-    var v = Cfg.get('foehnPairs', null), out = [];
+  function pairKeysOf(v){
+    var out = [];
     if (Array.isArray(v)) v.forEach(function(k){ if (typeof k === 'string' && hasOwn(PAIR_CATALOG, k) && out.indexOf(k) === -1) out.push(k); });
     return out.length ? out : PAIR_KEYS_DEFAULT.slice();
   }
+  function getPairKeys(){ return pairKeysOf(Cfg.get('foehnPairs', null)); }
+  function cleanName(n){ return String(n === null || n === undefined ? '' : n).replace(/[\x00-\x1f\x7f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 40); }
 
   // Ausgewählte Stationen
   var STATION_CODES_DEFAULT = ['00700WS', '02200MS', '06040WS', '08200MS'];
   function validStationCode(c){ return typeof c === 'string' && c.length > 0 && c.length <= 40 && /^[A-Za-z0-9_.\-]+$/.test(c); }
-  function getStationCodes(){
-    var v = Cfg.get('selectedStations', null);
+  function getStationCodes(){ return stationCodesOf(Cfg.get('selectedStations', null)); }
+  function stationCodesOf(v){
     if (Array.isArray(v)) {
       var out = [];
       v.forEach(function(c){ if (validStationCode(c) && out.indexOf(c) === -1) out.push(c); });
@@ -1178,7 +1292,8 @@
     { n: 2, name: 'Stufe 2', hint: 'Größer',     f: 1.15 },
     { n: 3, name: 'Stufe 3', hint: 'Am größten', f: 1.3 }
   ];
-  function getZoomLevel(){ var z = parseInt(Cfg.get('zoomLevel', 1), 10); return (z === 2 || z === 3) ? z : 1; }
+  function zoomLevelOf(v){ var z = parseInt(v, 10); return (z === 2 || z === 3) ? z : 1; }
+  function getZoomLevel(){ return zoomLevelOf(Cfg.get('zoomLevel', 1)); }
   function zoomFactor(){ return ZOOM_LEVELS[getZoomLevel() - 1].f; }
   function applyZoomLevel(n, save){
     n = (n === 2 || n === 3) ? n : 1;
@@ -1195,8 +1310,8 @@
   var MAP_LAYER_KEYS = ['osm', 'topo', 'sat'];
   var mapBaseLayerKey = 'osm';
   var mapLayerObjs = null;
-  function getMapView(){
-    var v = Cfg.get('mapView', null);
+  function getMapView(){ return mapViewOf(Cfg.get('mapView', null)); }
+  function mapViewOf(v){
     if (!v || typeof v !== 'object') return null;
     var lat = Number(v.lat), lon = Number(v.lon), zoom = parseInt(v.zoom, 10);
     if (!isFinite(lat) || !isFinite(lon) || lat < -85 || lat > 85 || lon < -180 || lon > 180 || !isFinite(zoom) || zoom < 3 || zoom > 18) return null;
@@ -1340,6 +1455,8 @@
     }
     function setOpen(v){
       panel.hidden = !v;
+      var secEl = host.closest('.section');
+      if (secEl) secEl.classList.toggle('op-raise', v);
       trigger.setAttribute('aria-expanded', v ? 'true' : 'false');
       if (v) { search.value = ''; filter = ''; renderList(); if (window.matchMedia && !window.matchMedia('(pointer:coarse)').matches) search.focus(); }
     }
@@ -1447,43 +1564,57 @@
   }
 
   function buildExport(){
-    var out = { app: 'tolwind.bz.it', version: 1, exportedAt: new Date().toISOString(),
-      foehnPairs: getPairKeys(), selectedStations: getStationCodes(), zoomLevel: getZoomLevel() };
-    var mv = getMapView();
-    if (mv) out.mapView = mv;
+    return {
+      app: 'tolwind.bz.it', version: 2, exportedAt: new Date().toISOString(),
+      active: Cfg.activeIndex(),
+      profiles: Cfg.rawProfiles().map(function(p){
+        return { name: cleanName(p.name), foehnPairs: pairKeysOf(p.foehnPairs), selectedStations: stationCodesOf(p.selectedStations),
+                 zoomLevel: zoomLevelOf(p.zoomLevel), mapView: mapViewOf(p.mapView) || undefined };
+      })
+    };
+  }
+  function sanitizeProfile(o){
+    var out = { name: cleanName(o.name) };
+    if (Array.isArray(o.foehnPairs)) {
+      var p = [];
+      o.foehnPairs.forEach(function(k){ if (typeof k === 'string' && hasOwn(PAIR_CATALOG, k) && p.indexOf(k) === -1) p.push(k); });
+      if (p.length) out.foehnPairs = p;
+    }
+    if (Array.isArray(o.selectedStations)) {
+      var s = [];
+      o.selectedStations.forEach(function(c){ if (validStationCode(c) && s.indexOf(c) === -1 && s.length < 80) s.push(c); });
+      out.selectedStations = s;
+    }
+    if (o.mapView && typeof o.mapView === 'object') {
+      var lat = Number(o.mapView.lat), lon = Number(o.mapView.lon), zoom = parseInt(o.mapView.zoom, 10);
+      if (isFinite(lat) && isFinite(lon) && lat >= -85 && lat <= 85 && lon >= -180 && lon <= 180 && isFinite(zoom) && zoom >= 3 && zoom <= 18) {
+        out.mapView = { lat: Math.round(lat * 1e5) / 1e5, lon: Math.round(lon * 1e5) / 1e5, zoom: zoom,
+          layer: MAP_LAYER_KEYS.indexOf(o.mapView.layer) !== -1 ? o.mapView.layer : 'osm' };
+      }
+    }
+    var z = parseInt(o.zoomLevel, 10);
+    if (z === 1 || z === 2 || z === 3) out.zoomLevel = z;
     return out;
   }
   function sanitizeConfig(obj){
     if (!obj || typeof obj !== 'object' || obj.app !== 'tolwind.bz.it') throw new Error('Das ist keine Konfigurationsdatei von dieser Seite.');
-    var out = {};
-    if (Array.isArray(obj.foehnPairs)) {
-      var p = [];
-      obj.foehnPairs.forEach(function(k){ if (typeof k === 'string' && hasOwn(PAIR_CATALOG, k) && p.indexOf(k) === -1) p.push(k); });
-      if (p.length) out.foehnPairs = p;
-    }
-    if (Array.isArray(obj.selectedStations)) {
-      var s = [];
-      obj.selectedStations.forEach(function(c){ if (validStationCode(c) && s.indexOf(c) === -1 && s.length < 80) s.push(c); });
-      out.selectedStations = s;
-    }
-    if (obj.mapView && typeof obj.mapView === 'object') {
-      var lat = Number(obj.mapView.lat), lon = Number(obj.mapView.lon), zoom = parseInt(obj.mapView.zoom, 10);
-      if (isFinite(lat) && isFinite(lon) && lat >= -85 && lat <= 85 && lon >= -180 && lon <= 180 && isFinite(zoom) && zoom >= 3 && zoom <= 18) {
-        out.mapView = { lat: Math.round(lat * 1e5) / 1e5, lon: Math.round(lon * 1e5) / 1e5, zoom: zoom,
-          layer: MAP_LAYER_KEYS.indexOf(obj.mapView.layer) !== -1 ? obj.mapView.layer : 'osm' };
-      }
-    }
-    var z = parseInt(obj.zoomLevel, 10);
-    if (z === 1 || z === 2 || z === 3) out.zoomLevel = z;
-    return out;
+    var src = Array.isArray(obj.profiles)
+      ? obj.profiles.filter(function(p){ return p && typeof p === 'object' && !Array.isArray(p); }).slice(0, MAX_PROFILES)
+      : [obj];   // Version 1: eine einzelne Konfiguration
+    if (!src.length) throw new Error('Die Datei enthält keine Konfiguration.');
+    var profiles = src.map(sanitizeProfile);
+    if (profiles.length > 1) profiles.forEach(function(p, i){ if (!p.name) p.name = 'Profil ' + (i + 1); });
+    var act = parseInt(obj.active, 10);
+    return { profiles: profiles, active: (act >= 0 && act < profiles.length) ? act : 0 };
   }
+  var profOpen = true;   // ist das aktive Profil ausgeklappt?
   function refreshAfterConfigChange(){
-    if (lastData) render(lastData);
+    applyZoomLevel(getZoomLevel(), false);   // zeichnet auch das Föhndiagramm neu
     if (pairsPicker) pairsPicker.refresh();
     if (stationsPicker) stationsPicker.refresh();
-    var v = getMapView() || defaultMapView();
-    applyMapViewToInstance(v);
+    applyMapViewToInstance(getMapView() || defaultMapView());
     renderZoomOptions();
+    renderProfileUi();
     var selPage = document.getElementById('page-selected');
     if (selPage && selPage.style.display !== 'none' && window.renderSelectedStations) window.renderSelectedStations();
   }
@@ -1492,14 +1623,85 @@
     var obj;
     try { obj = JSON.parse(text); } catch (e) { throw new Error('Die Datei konnte nicht gelesen werden (kein gültiges Format).'); }
     var clean = sanitizeConfig(obj);
-    var keepHint = Cfg.get('hintHidden', false);
-    Cfg.replace(clean);
-    if (keepHint) Cfg.set('hintHidden', true);
-    applyZoomLevel(getZoomLevel(), false);
+    Cfg.replaceProfiles(clean.profiles, clean.active);
+    profOpen = true;
     refreshAfterConfigChange();
   }
 
+  /* ----- Profile: Auswahl, Karten, Benennen ----- */
+  function byId(id){ return document.getElementById(id); }
+  function renderProfileUi(){
+    var list = Cfg.list(), multi = list.length > 1;
+    var chooser = byId('cfgChooser'), sel = byId('cfgSelect'), cards = byId('cfgProfiles');
+    var body = byId('cfgProfileBody'), home = byId('cfgBodyHome'), acts = byId('cfgProfActions');
+    if (!chooser || !body) return;
+    home.appendChild(body);   // zuerst aus den alten Karten herausnehmen
+    chooser.hidden = !multi;
+    acts.hidden = !multi;
+    if (!multi) { cards.innerHTML = ''; if (windMapInstance) setTimeout(function(){ windMapInstance.invalidateSize(); }, 60); return; }
+    sel.innerHTML = list.map(function(p){ return '<option value="' + escHtml(p.id) + '"' + (p.active ? ' selected' : '') + '>' + escHtml(p.name || 'Ohne Namen') + '</option>'; }).join('');
+    cards.innerHTML = list.map(function(p){
+      var open = p.active && profOpen;
+      return '<div class="prof-card' + (p.active ? ' active' : '') + '" data-id="' + escHtml(p.id) + '">' +
+        '<button type="button" class="prof-head" aria-expanded="' + open + '"><span class="prof-name">' + escHtml(p.name || 'Ohne Namen') + '</span>' +
+        (p.active ? '<span class="prof-badge">aktiv</span>' : '') + '<span class="prof-chev" aria-hidden="true"></span></button>' +
+        '<div class="prof-body"' + (open ? '' : ' hidden') + '></div></div>';
+    }).join('');
+    var host = cards.querySelector('.prof-card.active .prof-body');
+    if (host) host.appendChild(body);
+    if (windMapInstance) setTimeout(function(){ windMapInstance.invalidateSize(); }, 80);
+  }
+  function switchProfile(id){
+    if (!Cfg.setActive(id)) return;
+    profOpen = true;
+    refreshAfterConfigChange();
+  }
+  function uniqueProfileName(){
+    var names = Cfg.list().map(function(p){ return p.name; }), n = names.length + 1, nm = 'Profil ' + n;
+    while (names.indexOf(nm) !== -1) { n++; nm = 'Profil ' + n; }
+    return nm;
+  }
+
+  var nameDlgSave = null;
+  function openNameDialog(o){
+    byId('nameTitle').textContent = o.title;
+    byId('nameText').textContent = o.text || '';
+    byId('nameInput').value = o.value || '';
+    byId('nameErr').textContent = '';
+    byId('nameSave').textContent = o.confirm || 'Speichern';
+    nameDlgSave = o.onSave;
+    var ov = byId('nameOverlay');
+    ov.classList.add('open'); ov.setAttribute('aria-hidden', 'false');
+    setTimeout(function(){ var i = byId('nameInput'); i.focus(); i.select(); }, 60);
+  }
+  function closeNameDialog(){
+    var ov = byId('nameOverlay');
+    ov.classList.remove('open'); ov.setAttribute('aria-hidden', 'true');
+    nameDlgSave = null;
+  }
+  function createProfileFlow(){
+    var cur = Cfg.list().filter(function(p){ return p.active; })[0];
+    if (Cfg.list().length >= MAX_PROFILES) { cfgSay('cfgNewProfileStatus', 'Es sind höchstens ' + MAX_PROFILES + ' Profile möglich.', true); return; }
+    function doCreate(){
+      Cfg.add(uniqueProfileName());
+      profOpen = true;
+      cfgSay('cfgNewProfileStatus', '');
+      refreshAfterConfigChange();
+      setTimeout(function(){ var c = document.querySelector('#cfgProfiles .prof-card.active'); if (c && c.scrollIntoView) c.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120);
+    }
+    if (!cur.name) {
+      // Erstes zusätzliches Profil: die bisherige Konfiguration braucht erst einen Namen
+      openNameDialog({
+        title: 'Aktuelle Konfiguration benennen',
+        text: 'Damit du die Profile unterscheiden kannst, braucht die aktuelle Konfiguration einen Namen. Danach wird sie eingeklappt und ein neues Profil mit den Standardeinstellungen angelegt.',
+        value: '', confirm: 'Speichern',
+        onSave: function(n){ Cfg.rename(cur.id, n); doCreate(); }
+      });
+    } else doCreate();
+  }
+
   window.renderSettings = function(){
+    renderProfileUi();
     attachMapToSettings();
     if (!pairsPicker) {
       pairsPicker = createPicker(document.getElementById('cfgPairsPicker'), {
@@ -1595,6 +1797,46 @@
         navigator.clipboard.writeText(ta.value).then(function(){ cfgSay('cfgTextStatus', 'Text kopiert.'); }, function(){ cfgSay('cfgTextStatus', done ? 'Text kopiert.' : 'Bitte den markierten Text von Hand kopieren.', !done); });
       } else cfgSay('cfgTextStatus', done ? 'Text kopiert.' : 'Bitte den markierten Text von Hand kopieren.', !done);
     });
+    // Profile
+    byId('cfgSelect').addEventListener('change', function(){ switchProfile(this.value); });
+    byId('cfgProfiles').addEventListener('click', function(e){
+      var head = e.target.closest && e.target.closest('.prof-head');
+      if (!head) return;
+      var card = head.closest('.prof-card'), id = card.getAttribute('data-id');
+      if (card.classList.contains('active')) { profOpen = !profOpen; renderProfileUi(); }
+      else switchProfile(id);
+    });
+    byId('cfgNewProfile').addEventListener('click', createProfileFlow);
+    byId('cfgProfRename').addEventListener('click', function(){
+      var cur = Cfg.list().filter(function(p){ return p.active; })[0];
+      openNameDialog({ title: 'Name ändern', text: '', value: cur.name, confirm: 'Speichern', onSave: function(n){ Cfg.rename(cur.id, n); renderProfileUi(); } });
+    });
+    var delBtn = byId('cfgProfDelete'), delTimer = null;
+    delBtn.addEventListener('click', function(){
+      if (!delBtn.classList.contains('armed')) {
+        delBtn.classList.add('armed'); delBtn.textContent = 'Wirklich löschen? Nochmal tippen';
+        delTimer = setTimeout(function(){ delBtn.classList.remove('armed'); delBtn.textContent = 'Dieses Profil löschen'; }, 4000);
+        return;
+      }
+      if (delTimer) clearTimeout(delTimer);
+      delBtn.classList.remove('armed'); delBtn.textContent = 'Dieses Profil löschen';
+      Cfg.removeProfile(Cfg.activeId());
+      profOpen = true;
+      refreshAfterConfigChange();
+    });
+    byId('nameForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = cleanName(byId('nameInput').value);
+      if (!v) { byId('nameErr').textContent = 'Bitte einen Namen eingeben.'; byId('nameInput').focus(); return; }
+      var cb = nameDlgSave;
+      closeNameDialog();
+      if (cb) cb(v);
+    });
+    byId('nameCancel').addEventListener('click', closeNameDialog);
+    byId('nameClose').addEventListener('click', closeNameDialog);
+    byId('nameOverlay').addEventListener('click', function(e){ if (e.target === this) closeNameDialog(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && byId('nameOverlay').classList.contains('open')) closeNameDialog(); });
+
     var resetBtn = document.getElementById('cfgResetAll'), armTimer = null;
     resetBtn.addEventListener('click', function(){
       if (!resetBtn.classList.contains('armed')) {
@@ -1607,7 +1849,7 @@
       resetBtn.classList.remove('armed');
       resetBtn.textContent = 'Alle Einstellungen zurücksetzen';
       Cfg.clear();
-      applyZoomLevel(1, false);
+      profOpen = true;
       refreshAfterConfigChange();
       cfgSay('cfgResetStatus', 'Alle gespeicherten Einstellungen wurden gelöscht. Es gilt wieder die Standardansicht.');
     });
@@ -1618,6 +1860,12 @@
     var host = document.getElementById('zsOptions');
     if (!host) return;
     var cur = getZoomLevel();
+    var note = document.getElementById('zsProfile'), profs = Cfg.list();
+    if (note) {
+      var act = profs.filter(function(p){ return p.active; })[0];
+      note.hidden = profs.length < 2;
+      note.textContent = profs.length > 1 ? 'Diese Einstellung gilt für die Konfiguration „' + (act && act.name ? act.name : 'Ohne Namen') + '“.' : '';
+    }
     host.innerHTML = ZOOM_LEVELS.map(function(z){
       return '<button type="button" class="zs-opt" role="radio" aria-checked="' + (z.n === cur) + '" data-level="' + z.n + '" style="--zf:' + z.f + ';">' +
         '<span class="zs-radio"></span>' +
@@ -1649,7 +1897,15 @@
   function initMenu(){
     var toggle = document.getElementById('menuToggle');
     var dropdown = document.getElementById('menuDropdown');
-    var items = dropdown.querySelectorAll('.menu-item');
+    var items = dropdown.querySelectorAll('.menu-item[data-page]');
+    var subWrap = document.getElementById('menuSettingsSub'), groupBtn = document.getElementById('menuSettingsBtn');
+    var currentPage = 'foehndiagramm';
+    function setSub(open){
+      subWrap.hidden = !open;
+      groupBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      groupBtn.classList.toggle('open', open);
+    }
+    groupBtn.addEventListener('click', function(){ setSub(subWrap.hidden); });
     var pages = { foehndiagramm: document.getElementById('page-foehndiagramm'), livewerte: document.getElementById('page-livewerte'), selected: document.getElementById('page-selected'), foehnprognose: document.getElementById('page-foehnprognose'), livetracking: document.getElementById('page-livetracking'), settings: document.getElementById('page-settings'), zoom: document.getElementById('page-zoom') };
     var titles = { foehndiagramm: 'Föhndiagramm', livewerte: 'Live-Windwerte', selected: 'Ausgewählte Stationen', foehnprognose: 'Föhnprognose', livetracking: 'Live-Tracking', settings: 'Konfigurieren', zoom: 'Zoomstufe' };
     var titleEl = document.getElementById('pageTitle');
@@ -1712,6 +1968,7 @@
 
     function activatePage(page){
       if (!pages[page]) page = 'foehndiagramm';
+      currentPage = page;
       if (page !== 'settings' && window.onLeaveSettings) window.onLeaveSettings();
       items.forEach(function(i){ i.classList.toggle('active', i.getAttribute('data-page') === page); });
       Object.keys(pages).forEach(function(key){
@@ -1739,6 +1996,8 @@
       e.stopPropagation();
       var isOpen = dropdown.classList.toggle('open');
       toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      // Einstellungen sind nur aufgeklappt, wenn man gerade auf einer Einstellungsseite ist
+      if (isOpen) setSub(currentPage === 'settings' || currentPage === 'zoom');
     });
 
     items.forEach(function(item){
