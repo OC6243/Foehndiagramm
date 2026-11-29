@@ -646,7 +646,7 @@
     padding:12px 14px; border:1px solid var(--hairline); border-radius:10px; background:var(--panel);
   }
   .prof-card{ margin-top:19.2px; background:var(--panel); border:1px solid var(--hairline); border-radius:16px; overflow:visible; }
-  .prof-card.active{ border:2px solid var(--cool); background:rgba(62,110,142,0.07); }
+  .prof-card.active{ border:0; box-shadow:0 0 0 2px var(--cool); background:rgba(62,110,142,0.07); }  /* Rahmen außen, damit der Inhalt (z. B. die Karte) genauso breit ist wie sonst */
   .prof-head{
     width:100%; display:flex; align-items:center; gap:10px; text-align:left; cursor:pointer;
     background:none; border:none; padding:14px 16px; border-radius:14px; color:var(--ink);
@@ -659,7 +659,7 @@
   .prof-chev{ margin-left:auto; }
   .prof-chev::after{ content:'▾'; color:var(--muted); }
   .prof-head[aria-expanded="true"] .prof-chev::after{ content:'▴'; }
-  .prof-body{ padding:0 12px 14px; }
+  .prof-body{ padding:0 0 14px; }
   .prof-body[hidden]{ display:none; }
   .prof-body > div > .section:first-of-type, .prof-body #cfgProfActions + .section{ margin-top:10px; }
   .prof-actions{ display:flex; flex-wrap:wrap; gap:10px; padding:4px 4px 0; }
@@ -700,8 +700,7 @@
     font-family:'IBM Plex Mono', monospace; font-size:12px; line-height:1.45; color:var(--ink);
     border:1px solid var(--hairline); border-radius:8px; padding:10px; background:#F7F8F8;
   }
-  #cfgMapHost #windMap{ height:460px; }
-  @media (max-width:600px){ #cfgMapHost #windMap{ height:380px; } }
+  #cfgMapHost{ margin-top:2px; }
 
   /* Auswahlliste mit Suche, nummerierten Häkchen und Vorschau mit Verschiebe-Griff */
   .op{ position:relative; }
@@ -840,7 +839,7 @@
             <button type="button" class="menu-item menu-group" id="menuSettingsBtn" aria-expanded="false" aria-controls="menuSettingsSub"><span>Einstellungen</span><span class="menu-chev" aria-hidden="true"></span></button>
             <div id="menuSettingsSub" hidden>
               <button class="menu-item sub" data-page="settings">Konfigurieren</button>
-              <button class="menu-item sub" data-page="zoom">Zoomstufe</button>
+              <button class="menu-item sub" data-page="zoom">Darstellung</button>
             </div>
           </div>
         </div>
@@ -897,7 +896,7 @@
     <div id="page-selected" style="display:none;">
       <div class="section">
         <div class="selected-stations-grid" id="selectedStationsGrid"></div>
-        <p class="wind-note">Quelle: <a href="https://wetter.provinz.bz.it/de/messungen" target="_blank" rel="noopener">Autonome Provinz Bozen - Südtirol</a> · Auswahl und Reihenfolge ändern unter Einstellungen → Konfigurieren.</p>
+        <div id="selectedSources"></div>
       </div>
     </div>
 
@@ -930,7 +929,7 @@
     <div id="page-settings" style="display:none;">
       <div class="section" id="cfgChooser" hidden>
         <h2>Konfiguration wählen</h2>
-        <p class="cfg-help">Die gewählte Konfiguration gilt für die ganze Seite (Föhndiagramm, Live-Windwerte, Ausgewählte Stationen, Zoomstufe).</p>
+        <p class="cfg-help">Die gewählte Konfiguration gilt für die ganze Seite (Föhndiagramm, Live-Windwerte, Ausgewählte Stationen, Darstellung).</p>
         <select class="cfg-select" id="cfgSelect" aria-label="Konfiguration wählen"></select>
       </div>
       <div id="cfgProfiles"></div>
@@ -941,13 +940,13 @@
       </div>
       <div class="section">
         <h2>Föhndiagramm</h2>
-        <p class="cfg-help">Wähle, welche Stationspaare im Reiter <b>Föhndiagramm</b> angezeigt werden. Die Nummer zeigt die Reihenfolge. Standard sind Bozen – Innsbruck und Eyrs – Landeck. Schwellenwerte gibt es nur für Bozen – Innsbruck, bei den anderen Paaren sind sie noch nicht bekannt.</p>
+        <p class="cfg-help">Wähle, welche Stationspaare im Reiter <b>Föhndiagramm</b> angezeigt werden. Die Nummer zeigt die Reihenfolge.</p>
         <div id="cfgPairsPicker"></div>
       </div>
 
       <div class="section">
         <h2>Live-Windwerte</h2>
-        <p class="cfg-help">Verschiebe die Karte und ändere bei Bedarf Zoomstufe oder Kartenart (Symbol oben rechts in der Karte). Mit dem grünen Knopf legst du die gezeigte Ansicht als <b>Startansicht</b> fest. Tipp auf eine freie Stelle zoomt heraus, Doppeltipp hinein.</p>
+        <p class="cfg-help">Verschiebe die Karte und ändere bei Bedarf Zoomstufe oder Kartenart (Symbol oben rechts in der Karte). Mit dem grünen Knopf legst du die gezeigte Ansicht als <b>Startansicht</b> fest.</p>
         <div id="cfgMapHost"></div>
         <div class="cfg-actions">
           <button type="button" class="cfg-btn green" id="cfgMapSave">Als Startansicht festlegen</button>
@@ -958,7 +957,7 @@
 
       <div class="section">
         <h2>Ausgewählte Stationen</h2>
-        <p class="cfg-help">Wähle, welche Stationen im Reiter <b>Ausgewählte Stationen</b> erscheinen (Südtirol und Zusatzstationen). Die Nummer zeigt die Reihenfolge.</p>
+        <p class="cfg-help">Wähle, welche Stationen im Reiter <b>Ausgewählte Stationen</b> erscheinen.</p>
         <div id="cfgStationsPicker"></div>
       </div>
       </div></div>
@@ -993,7 +992,7 @@
 
       <div class="section">
         <h2>Weiteres Einstellungsprofil</h2>
-        <p class="cfg-help">Mit mehreren Profilen kannst du z. B. verschiedene Stationsauswahlen oder Kartenansichten getrennt speichern und zwischen ihnen wechseln. Ein neues Profil startet mit den Standardeinstellungen.</p>
+        <p class="cfg-help">Mit mehreren Profilen kannst du z. B. verschiedene Stationsauswahlen oder Kartenansichten getrennt speichern und zwischen ihnen wechseln.</p>
         <div class="cfg-actions"><button type="button" class="cfg-btn primary" id="cfgNewProfile">Weiteres Einstellungsprofil erstellen</button></div>
         <p class="cfg-status" id="cfgNewProfileStatus" aria-live="polite"></p>
       </div>
@@ -1001,10 +1000,10 @@
 
     <div id="page-zoom" style="display:none;">
       <div class="section">
-        <h2>Zoomstufe</h2>
-        <p class="cfg-help">Wähle, wie groß Schrift und Symbole dargestellt werden. <b>Stufe 1</b> entspricht der bisherigen Darstellung, <b>Stufe 3</b> ist am größten und besonders gut lesbar.</p>
+        <h2>Textgröße</h2>
+        <p class="cfg-help">Wähle, wie groß Schrift und Symbole dargestellt werden.</p>
         <p class="cfg-help" id="zsProfile" hidden></p>
-        <div class="zs-options" id="zsOptions" role="radiogroup" aria-label="Zoomstufe"></div>
+        <div class="zs-options" id="zsOptions" role="radiogroup" aria-label="Textgröße"></div>
         <p class="cfg-status" id="zsStatus" aria-live="polite"></p>
       </div>
     </div>
@@ -1084,7 +1083,7 @@
       </p>
       <p>
         Wenn du unter „Einstellungen“ etwas änderst (Stationspaare, ausgewählte Stationen, Startansicht der Karte,
-        Zoomstufe) oder den Hinweis zu Cookies und Einstellungen bestätigst, speichert dein Browser diese Angaben im
+        Textgröße) oder den Hinweis zu Cookies und Einstellungen bestätigst, speichert dein Browser diese Angaben im
         lokalen Speicher (Local Storage) auf deinem Gerät. Sie werden nicht an den Betreiber oder Dritte übertragen und
         lassen sich unter Einstellungen → Konfigurieren oder in den Browserdaten jederzeit löschen. Der zuletzt geöffnete
         Reiter wird bis zum Schließen des Browsers im Sitzungsspeicher (Session Storage) gemerkt.
@@ -1152,7 +1151,7 @@
       <summary>Mehr erfahren…</summary>
       <div class="hint-more-body">
         <p><b>Keine Cookies:</b> Weder diese Seite noch die Reichweitenmessung setzen Cookies.</p>
-        <p><b>Lokaler Speicher:</b> Wenn du unter „Einstellungen“ etwas änderst (Stationspaare, ausgewählte Stationen, Startansicht der Karte, Zoomstufe) oder dieses Feld bestätigst, speichert dein Browser das auf deinem Gerät (Local Storage). Diese Angaben verlassen dein Gerät nicht und werden an niemanden übertragen. Du kannst sie unter Einstellungen → Konfigurieren zurücksetzen oder in den Browserdaten löschen.</p>
+        <p><b>Lokaler Speicher:</b> Wenn du unter „Einstellungen“ etwas änderst (Stationspaare, ausgewählte Stationen, Startansicht der Karte, Textgröße) oder dieses Feld bestätigst, speichert dein Browser das auf deinem Gerät (Local Storage). Diese Angaben verlassen dein Gerät nicht und werden an niemanden übertragen. Du kannst sie unter Einstellungen → Konfigurieren zurücksetzen oder in den Browserdaten löschen.</p>
         <p><b>Kurzzeitspeicher:</b> Der zuletzt geöffnete Reiter wird nur bis zum Schließen des Browsers gemerkt (Session Storage).</p>
         <p><b>Reichweitenmessung:</b> GoatCounter, anonym, ohne Cookies und ohne Nutzerprofile.</p>
       </div>
@@ -1399,10 +1398,20 @@
     function optsById(){ var m = {}; o.getOptions().forEach(function(x){ m[x.id] = x; }); return m; }
     function sel(){ var m = optsById(); return o.getSelected().filter(function(id){ return m[id]; }); }
 
+    // Beim Öffnen stehen die bereits gewählten Einträge (in ihrer Reihenfolge) ganz oben,
+    // danach der Rest. Die Reihenfolge bleibt, solange die Liste offen ist, damit nichts springt.
+    var pinned = [];
+    function orderedOptions(){
+      var all = o.getOptions(), m = {}, out = [], used = {};
+      all.forEach(function(x){ m[x.id] = x; });
+      pinned.forEach(function(id){ if (m[id] && !used[id]) { out.push(m[id]); used[id] = true; } });
+      all.forEach(function(x){ if (!used[x.id]) out.push(x); });
+      return out;
+    }
     function renderList(){
       var keep = list.scrollTop;
       var s = sel(), q = filter.trim().toLowerCase();
-      var html = o.getOptions().filter(function(x){
+      var html = orderedOptions().filter(function(x){
         return !q || (x.label + ' ' + (x.sub || '')).toLowerCase().indexOf(q) !== -1;
       }).map(function(x){
         var i = s.indexOf(x.id);
@@ -1458,7 +1467,7 @@
       var secEl = host.closest('.section');
       if (secEl) secEl.classList.toggle('op-raise', v);
       trigger.setAttribute('aria-expanded', v ? 'true' : 'false');
-      if (v) { search.value = ''; filter = ''; renderList(); if (window.matchMedia && !window.matchMedia('(pointer:coarse)').matches) search.focus(); }
+      if (v) { pinned = sel(); search.value = ''; filter = ''; renderList(); list.scrollTop = 0; if (window.matchMedia && !window.matchMedia('(pointer:coarse)').matches) search.focus(); }
     }
 
     trigger.addEventListener('click', function(e){ e.stopPropagation(); setOpen(panel.hidden); });
@@ -1518,7 +1527,7 @@
     });
 
     renderAll();
-    var api = { refresh: renderAll };
+    var api = { refresh: function(){ pinned = sel(); renderAll(); } };
     allPickers.push(api);
     return api;
   }
@@ -1855,7 +1864,7 @@
     });
   }
 
-  /* ----- Seite "Zoomstufe" ----- */
+  /* ----- Seite "Darstellung" (Textgröße) ----- */
   function renderZoomOptions(){
     var host = document.getElementById('zsOptions');
     if (!host) return;
@@ -1907,7 +1916,7 @@
     }
     groupBtn.addEventListener('click', function(){ setSub(subWrap.hidden); });
     var pages = { foehndiagramm: document.getElementById('page-foehndiagramm'), livewerte: document.getElementById('page-livewerte'), selected: document.getElementById('page-selected'), foehnprognose: document.getElementById('page-foehnprognose'), livetracking: document.getElementById('page-livetracking'), settings: document.getElementById('page-settings'), zoom: document.getElementById('page-zoom') };
-    var titles = { foehndiagramm: 'Föhndiagramm', livewerte: 'Live-Windwerte', selected: 'Ausgewählte Stationen', foehnprognose: 'Föhnprognose', livetracking: 'Live-Tracking', settings: 'Konfigurieren', zoom: 'Zoomstufe' };
+    var titles = { foehndiagramm: 'Föhndiagramm', livewerte: 'Live-Windwerte', selected: 'Ausgewählte Stationen', foehnprognose: 'Föhnprognose', livetracking: 'Live-Tracking', settings: 'Konfigurieren', zoom: 'Darstellung' };
     var titleEl = document.getElementById('pageTitle');
 
     function updateTitleWrapState(){
@@ -2884,6 +2893,38 @@
     'GeoSphere Austria': 'https://www.geosphere.at',
     'Meteotrentino': 'https://www.meteotrentino.it'
   };
+  // Anzeigenamen der Quellen (gleiche Namen und Reihenfolge wie unter der Live-Karte)
+  var SOURCE_ORDER = ['Südtirol', 'MeteoSchweiz', 'SLF', 'lawinen.report', 'GeoSphere Austria', 'Meteotrentino'];
+  var SOURCE_NAMES = {
+    'Südtirol': 'Autonome Provinz Bozen - Südtirol',
+    'MeteoSchweiz': 'MeteoSchweiz',
+    'SLF': 'WSL-Institut für Schnee- und Lawinenforschung SLF',
+    'lawinen.report': 'Lawinenwarndienst Tirol / lawinen.report',
+    'GeoSphere Austria': 'GeoSphere Austria',
+    'Meteotrentino': 'Meteotrentino'
+  };
+  // Quellen genau der Stationen, die gerade angezeigt werden: eine Quelle voll sichtbar,
+  // mehrere eingeklappt wie unter der Live-Karte.
+  function renderSelectedSources(stationList){
+    var host = document.getElementById('selectedSources');
+    if (!host) return;
+    var keys = [], other = [];
+    stationList.forEach(function(st){
+      var k = sourceKey(st);
+      if (SOURCE_NAMES[k]) { if (keys.indexOf(k) === -1) keys.push(k); }
+      else {
+        var lbl = String(st.attribution || st.source || '').replace(/^Quelle:\s*/, '');
+        if (lbl && other.indexOf(lbl) === -1) other.push(lbl);
+      }
+    });
+    keys.sort(function(a, b){ return SOURCE_ORDER.indexOf(a) - SOURCE_ORDER.indexOf(b); });
+    var links = keys.map(function(k){ return '<a href="' + SOURCE_LINKS[k] + '" target="_blank" rel="noopener">' + escHtml(SOURCE_NAMES[k]) + '</a>'; })
+      .concat(other.map(function(l){ return escHtml(l); }));
+    if (!links.length) { host.innerHTML = ''; return; }
+    if (links.length === 1) host.innerHTML = '<p class="wind-note">Quelle: ' + links[0] + '</p>';
+    else host.innerHTML = '<details class="src-more wind-note"><summary>Quellen: <span class="src-toggle"><span class="when-closed">Mehr anzeigen</span><span class="when-open">Weniger anzeigen</span></span></summary>' +
+      '<div class="src-more-body">' + links.join(' · ') + '</div></details>';
+  }
   function sourceKey(station){
     if (!station.extra) return 'Südtirol';
     var src = station.source || '';
@@ -3794,8 +3835,10 @@
         var shownCodes = getStationCodes().filter(function(c){ return !!catalog.byCode[c]; });
         if (!shownCodes.length) {
           grid.innerHTML = '<p class="wind-note">Keine Station ausgewählt. Die Auswahl lässt sich unter Einstellungen → Konfigurieren ändern.</p>';
+          renderSelectedSources([]);
           return;
         }
+        renderSelectedSources(shownCodes.map(function(c){ return catalog.byCode[c]; }));
         grid.innerHTML = shownCodes.map(function(code){
           var station = catalog.byCode[code];
           if (!station) return '';
@@ -3877,7 +3920,7 @@
           });
         });
       })
-      .catch(function(){ grid.innerHTML = '<p class="wind-note">Daten konnten nicht geladen werden.</p>'; });
+      .catch(function(){ grid.innerHTML = '<p class="wind-note">Daten konnten nicht geladen werden.</p>'; renderSelectedSources([]); });
   };
   /* ---------- Föhnprognose (zwei externe Diagramme) ---------- */
   var foehnprognoseVisited = false;
