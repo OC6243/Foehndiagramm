@@ -12,7 +12,7 @@ ins Repository, die Seite liest diese Dateien direkt.
 - **Ausgewählte Stationen** – Auswahl der wichtigsten Startplätze und Stationen
 - **Föhnprognose**
 - **Live-Tracking** – Links zu XContest und Burnair
-- **Einstellungen** (im Menü aufklappbar) – *Konfigurieren* (Stationspaare, Startansicht der Karte, Auswahl und Reihenfolge der „Ausgewählten Stationen“, Konfiguration herunterladen und hochladen) und *Zoomstufe* (3 Schriftgrößen)
+- **Einstellungen** (im Menü aufklappbar) – *Konfigurieren* (Stationspaare, Startansicht der Karte, Auswahl und Reihenfolge der „Ausgewählten Stationen“, Konfiguration herunterladen und hochladen) und *Darstellung* (Textgröße in 3 Stufen)
 
 ## Aufbau
 
@@ -28,6 +28,8 @@ ins Repository, die Seite liest diese Dateien direkt.
 | `CNAME` | Eigene Domain (tolwind.bz.it) für GitHub Pages |
 
 ### Einstellungen der Besucher
+
+In den Auswahllisten stehen die bereits gewählten Einträge beim Öffnen oben. Unter „Ausgewählte Stationen“ werden nur die Quellen der gerade angezeigten Stationen genannt (eine Quelle voll sichtbar, mehrere eingeklappt).
 
 Alle Einstellungen werden ausschließlich im Browser des Besuchers gespeichert (Local Storage, Schlüssel `tolwind-config-v1`), nicht auf dem Server. Standard ist die bisherige Ansicht. Beim ersten Besuch erscheint ein Hinweisfeld (keine Cookies, lokale Speicherung), das sich mit „Nicht mehr anzeigen“ dauerhaft ausblenden lässt. Die Datenschutz-Erklärung im Impressum nennt den lokalen Speicher ebenfalls.
 
