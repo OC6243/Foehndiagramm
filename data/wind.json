@@ -29203,12 +29203,6 @@
     "42830SF": {
       "rows": [
         {
-          "instantUTC": "2026-12-08T05:26:40.976Z",
-          "time": "06:26",
-          "avgKmh": null,
-          "gustKmh": null
-        },
-        {
           "instantUTC": "2026-12-08T05:32:09.744Z",
           "time": "06:32",
           "avgKmh": null,
@@ -29441,9 +29435,15 @@
           "time": "09:42",
           "avgKmh": null,
           "gustKmh": null
+        },
+        {
+          "instantUTC": "2026-12-08T08:46:52.457Z",
+          "time": "09:46",
+          "avgKmh": null,
+          "gustKmh": null
         }
       ],
-      "lastValueUTC": "2026-12-08T08:42:40.346Z"
+      "lastValueUTC": "2026-12-08T08:46:52.457Z"
     },
     "50400WS": {
       "rows": [
@@ -56046,6 +56046,15 @@
           "dirDeg": 165,
           "tempC": -8.8,
           "humidityPct": 80
+        },
+        {
+          "instantUTC": "2026-12-08T08:40:00.000Z",
+          "time": "09:40",
+          "avgKmh": 1.8,
+          "gustKmh": 4.3,
+          "dirDeg": 56,
+          "tempC": -8.4,
+          "humidityPct": 80
         }
       ],
       "meta": {
@@ -56059,7 +56068,7 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-08T08:30:00.000Z"
+      "lastValueUTC": "2026-12-08T08:40:00.000Z"
     },
     "GS_11313": {
       "rows": [
@@ -65838,5 +65847,5 @@
       "lastValueUTC": "2026-12-08T08:40:00.000Z"
     }
   },
-  "generatedAt": "08.12.2026, 09:42"
+  "generatedAt": "08.12.2026, 09:46"
 }
