@@ -29203,12 +29203,6 @@
     "42830SF": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T13:32:12.758Z",
-          "time": "14:32",
-          "avgKmh": null,
-          "gustKmh": null
-        },
-        {
           "instantUTC": "2026-12-09T13:36:46.531Z",
           "time": "14:36",
           "avgKmh": null,
@@ -29441,9 +29435,15 @@
           "time": "17:46",
           "avgKmh": null,
           "gustKmh": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:51:54.954Z",
+          "time": "17:51",
+          "avgKmh": null,
+          "gustKmh": null
         }
       ],
-      "lastValueUTC": "2026-12-09T16:46:54.695Z"
+      "lastValueUTC": "2026-12-09T16:51:54.954Z"
     },
     "50400WS": {
       "rows": [
@@ -35421,15 +35421,6 @@
     "MCH_SMM": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 11.9,
-          "gustKmh": 22,
-          "dirDeg": 244,
-          "tempC": 6.2,
-          "humidityPct": 35.3
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 12.6,
@@ -35770,6 +35761,15 @@
           "dirDeg": 195,
           "tempC": 3.2,
           "humidityPct": 60.4
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 9.7,
+          "gustKmh": 17.3,
+          "dirDeg": 196,
+          "tempC": 3.6,
+          "humidityPct": 58.1
         }
       ],
       "meta": {
@@ -35783,19 +35783,10 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "MCH_BUF": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 11.9,
-          "gustKmh": 26.3,
-          "dirDeg": 302,
-          "tempC": 0.5,
-          "humidityPct": 52.6
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -36137,6 +36128,15 @@
           "dirDeg": 50,
           "tempC": -2.8,
           "humidityPct": 87.7
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 3.2,
+          "gustKmh": 7.9,
+          "dirDeg": 17,
+          "tempC": -3.1,
+          "humidityPct": 88.1
         }
       ],
       "meta": {
@@ -36150,7 +36150,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "SLF_VSC1": {
       "rows": [
@@ -36520,6 +36520,15 @@
           "dirDeg": 89,
           "tempC": -7.4,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 11.9,
+          "gustKmh": 23.4,
+          "dirDeg": 120,
+          "tempC": -7,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -36533,7 +36542,7 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "SLF_OFE2": {
       "rows": [
@@ -36803,15 +36812,6 @@
     },
     "MCH_SCU": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 1.1,
-          "gustKmh": 2.2,
-          "dirDeg": 213,
-          "tempC": 0.2,
-          "humidityPct": 75.2
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -37153,6 +37153,15 @@
           "dirDeg": 62,
           "tempC": 0,
           "humidityPct": 87.1
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 0.4,
+          "gustKmh": 1.4,
+          "dirDeg": 316,
+          "tempC": -0.2,
+          "humidityPct": 87.1
         }
       ],
       "meta": {
@@ -37166,7 +37175,7 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TN_T0065": {
       "rows": [
@@ -37403,6 +37412,15 @@
           "dirDeg": 287,
           "tempC": -4.2,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 28.8,
+          "gustKmh": 59.4,
+          "dirDeg": 325,
+          "tempC": -4.1,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -37416,19 +37434,10 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "MCH_NAS": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 14.4,
-          "gustKmh": 26.3,
-          "dirDeg": 277,
-          "tempC": -4,
-          "humidityPct": 66.8
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -37770,6 +37779,15 @@
           "dirDeg": 207,
           "tempC": -5.2,
           "humidityPct": 94
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 9.4,
+          "gustKmh": 15.5,
+          "dirDeg": 197,
+          "tempC": -4.8,
+          "humidityPct": 90.7
         }
       ],
       "meta": {
@@ -37783,7 +37801,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "SLF_LAV1": {
       "rows": [
@@ -38153,6 +38171,15 @@
           "dirDeg": 334,
           "tempC": 2.2,
           "humidityPct": 66
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 3.2,
+          "gustKmh": 6.5,
+          "dirDeg": 39,
+          "tempC": 2.2,
+          "humidityPct": 66
         }
       ],
       "meta": {
@@ -38166,19 +38193,10 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TIROL_valdafur": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 10.5,
-          "gustKmh": 38.1,
-          "dirDeg": 291.3,
-          "tempC": -6.7,
-          "humidityPct": 76.8
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -38511,6 +38529,15 @@
           "dirDeg": 27.6,
           "tempC": -7.1,
           "humidityPct": 98.5
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 8.3,
+          "gustKmh": 26.7,
+          "dirDeg": 34.8,
+          "tempC": -7,
+          "humidityPct": 98.3
         }
       ],
       "meta": {
@@ -38524,19 +38551,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_gamoarbach": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 20.9,
-          "gustKmh": 55.2,
-          "dirDeg": 287.7,
-          "tempC": -7.7,
-          "humidityPct": 82.5
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -38878,6 +38896,15 @@
           "dirDeg": 315,
           "tempC": -7.8,
           "humidityPct": 99.8
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 11.4,
+          "gustKmh": 40.2,
+          "dirDeg": 320.9,
+          "tempC": -7.8,
+          "humidityPct": 99.8
         }
       ],
       "meta": {
@@ -38891,19 +38918,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_nachtweide": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 24.7,
-          "gustKmh": 67.9,
-          "dirDeg": 282.7,
-          "tempC": -9.3,
-          "humidityPct": 96.2
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -39209,6 +39227,15 @@
           "dirDeg": 286.1,
           "tempC": -8.1,
           "humidityPct": 98
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 41.8,
+          "gustKmh": 78.9,
+          "dirDeg": 286.7,
+          "tempC": -8,
+          "humidityPct": 98
         }
       ],
       "meta": {
@@ -39222,19 +39249,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_jamtalhuette_gamshorn": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 5.7,
-          "gustKmh": 15.4,
-          "dirDeg": 19.6,
-          "tempC": -9.4,
-          "humidityPct": 98.6
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -39576,6 +39594,15 @@
           "dirDeg": 29.9,
           "tempC": -8.6,
           "humidityPct": 99.6
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 24,
+          "gustKmh": 61.6,
+          "dirDeg": 29.9,
+          "tempC": -8.6,
+          "humidityPct": 99.6
         }
       ],
       "meta": {
@@ -39589,19 +39616,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_serfaus": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 5.9,
-          "gustKmh": 35.9,
-          "dirDeg": 224.3,
-          "tempC": -9.2,
-          "humidityPct": 86.3
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -39862,6 +39880,15 @@
           "dirDeg": 33.5,
           "tempC": -8.6,
           "humidityPct": 92.7
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 3.1,
+          "gustKmh": 33.4,
+          "dirDeg": 38.1,
+          "tempC": -8.5,
+          "humidityPct": 92.8
         }
       ],
       "meta": {
@@ -39875,19 +39902,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_plojen": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 15.5,
-          "gustKmh": 53.4,
-          "dirDeg": 257,
-          "tempC": -7.3,
-          "humidityPct": 89.8
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -40229,6 +40247,15 @@
           "dirDeg": 121.1,
           "tempC": -6.8,
           "humidityPct": 99
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 7,
+          "gustKmh": 26.9,
+          "dirDeg": 124.1,
+          "tempC": -6.9,
+          "humidityPct": 99
         }
       ],
       "meta": {
@@ -40242,19 +40269,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_falkaunsalpe": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 10.9,
-          "gustKmh": 24.8,
-          "dirDeg": 251.4,
-          "tempC": -7.7,
-          "humidityPct": 100
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -40596,6 +40614,15 @@
           "dirDeg": 269.9,
           "tempC": -7.1,
           "humidityPct": 100
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 26.5,
+          "gustKmh": 55.9,
+          "dirDeg": 270.1,
+          "tempC": -7,
+          "humidityPct": 100
         }
       ],
       "meta": {
@@ -40609,19 +40636,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_rifflsee": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 18,
-          "gustKmh": 39,
-          "dirDeg": 28.3,
-          "tempC": -4,
-          "humidityPct": 82.7
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -40783,6 +40801,15 @@
           "dirDeg": 61.7,
           "tempC": -4.5,
           "humidityPct": 90.5
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 4.9,
+          "gustKmh": 21.6,
+          "dirDeg": 56.5,
+          "tempC": -4.5,
+          "humidityPct": 90.5
         }
       ],
       "meta": {
@@ -40796,19 +40823,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:10:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_seirloecherkogel": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 12.7,
-          "gustKmh": 35.3,
-          "dirDeg": 294.6,
-          "tempC": -4.4,
-          "humidityPct": 82.2
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -41150,6 +41168,15 @@
           "dirDeg": 304.8,
           "tempC": -4.8,
           "humidityPct": 99
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 6.3,
+          "gustKmh": 23.9,
+          "dirDeg": 304.4,
+          "tempC": -4.8,
+          "humidityPct": 99
         }
       ],
       "meta": {
@@ -41163,19 +41190,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_agetwoad": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 16,
-          "gustKmh": 56.2,
-          "dirDeg": 343,
-          "tempC": -3.4,
-          "humidityPct": 77.4
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -41517,6 +41535,15 @@
           "dirDeg": 8.6,
           "tempC": -4,
           "humidityPct": 96.5
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 14.2,
+          "gustKmh": 24.9,
+          "dirDeg": 9.8,
+          "tempC": -4,
+          "humidityPct": 97.9
         }
       ],
       "meta": {
@@ -41530,19 +41557,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_burgbach": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 7.1,
-          "gustKmh": 30.4,
-          "dirDeg": 274.9,
-          "tempC": -4.2,
-          "humidityPct": 77.3
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -41884,6 +41902,15 @@
           "dirDeg": 264.5,
           "tempC": -4.9,
           "humidityPct": 99.7
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 4.5,
+          "gustKmh": 28.8,
+          "dirDeg": 267.8,
+          "tempC": -4.8,
+          "humidityPct": 100
         }
       ],
       "meta": {
@@ -41897,19 +41924,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_rettenbach": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 3.3,
-          "gustKmh": 5.6,
-          "dirDeg": 286.4,
-          "tempC": -11,
-          "humidityPct": 94.7
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -42098,6 +42116,15 @@
           "dirDeg": 287.3,
           "tempC": -11.4,
           "humidityPct": 94.7
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 3.1,
+          "gustKmh": 4.6,
+          "dirDeg": 287,
+          "tempC": -11.1,
+          "humidityPct": 94.9
         }
       ],
       "meta": {
@@ -42111,7 +42138,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:10:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_IGF_weissseespitze": {
       "rows": [
@@ -42140,15 +42167,6 @@
     },
     "TIROL_UIBK_latschbloder": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 4.5,
-          "gustKmh": 7.6,
-          "dirDeg": null,
-          "tempC": -7.8,
-          "humidityPct": null
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -42481,6 +42499,15 @@
           "dirDeg": null,
           "tempC": -7,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 4,
+          "gustKmh": 11,
+          "dirDeg": null,
+          "tempC": -6.8,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -42494,7 +42521,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_hintereis": {
       "rows": [
@@ -42596,6 +42623,15 @@
           "dirDeg": 30.7,
           "tempC": -8.8,
           "humidityPct": 92.4
+        },
+        {
+          "instantUTC": "2026-12-09T16:00:00.000Z",
+          "time": "17:00",
+          "avgKmh": 27,
+          "gustKmh": 57.2,
+          "dirDeg": 21.1,
+          "tempC": -8.9,
+          "humidityPct": 94.3
         }
       ],
       "meta": {
@@ -42609,19 +42645,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T15:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:00:00.000Z"
     },
     "TIROL_soelden_kreuzspitze": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 11.8,
-          "gustKmh": 19.9,
-          "dirDeg": 113.3,
-          "tempC": -11.1,
-          "humidityPct": 91.6
-        },
         {
           "instantUTC": "2026-12-09T10:30:00.000Z",
           "time": "11:30",
@@ -42692,15 +42719,6 @@
     },
     "TIROL_vorderegg": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 0.8,
-          "gustKmh": 16.5,
-          "dirDeg": 297.8,
-          "tempC": -5.1,
-          "humidityPct": 77.4
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -43006,6 +43024,15 @@
           "dirDeg": 48.4,
           "tempC": -5.6,
           "humidityPct": 91.7
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 16.5,
+          "gustKmh": 36.2,
+          "dirDeg": 49.6,
+          "tempC": -5.4,
+          "humidityPct": 92.1
         }
       ],
       "meta": {
@@ -43019,19 +43046,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_obergurgl_sonn": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 5.3,
-          "gustKmh": 14,
-          "dirDeg": 119.1,
-          "tempC": -9.7,
-          "humidityPct": 96.4
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -43373,6 +43391,15 @@
           "dirDeg": 104.3,
           "tempC": -10.4,
           "humidityPct": 95.4
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 11.7,
+          "gustKmh": 50.8,
+          "dirDeg": 104.5,
+          "tempC": -10.3,
+          "humidityPct": 95.5
         }
       ],
       "meta": {
@@ -43386,19 +43413,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_rosskar": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 12.3,
-          "gustKmh": 25.5,
-          "dirDeg": 177.5,
-          "tempC": -9.2,
-          "humidityPct": 98.8
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -43713,6 +43731,15 @@
           "dirDeg": 175.3,
           "tempC": -9.2,
           "humidityPct": 98.9
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 31.4,
+          "gustKmh": 65.1,
+          "dirDeg": 175.1,
+          "tempC": -9,
+          "humidityPct": 98.9
         }
       ],
       "meta": {
@@ -43726,19 +43753,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_schaufeljoch": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 9.1,
-          "gustKmh": 36,
-          "dirDeg": 77.9,
-          "tempC": -9.7,
-          "humidityPct": 98.4
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -44080,6 +44098,15 @@
           "dirDeg": 141.3,
           "tempC": -9.3,
           "humidityPct": 99.4
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 8.1,
+          "gustKmh": 24.8,
+          "dirDeg": 141,
+          "tempC": -9.3,
+          "humidityPct": 99.4
         }
       ],
       "meta": {
@@ -44093,19 +44120,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_stubaiergletscher_eisgrat": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 19.3,
-          "gustKmh": 45.2,
-          "dirDeg": 292.4,
-          "tempC": -10.2,
-          "humidityPct": 95.4
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -44447,6 +44465,15 @@
           "dirDeg": 1.9,
           "tempC": -9.7,
           "humidityPct": 95.9
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 7.2,
+          "gustKmh": 56.9,
+          "dirDeg": 2.3,
+          "tempC": -9.6,
+          "humidityPct": 96
         }
       ],
       "meta": {
@@ -44460,19 +44487,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_breiter_grieskogel": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 0,
-          "gustKmh": 0,
-          "dirDeg": 0,
-          "tempC": -11.1,
-          "humidityPct": 94.5
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -44796,6 +44814,15 @@
           "dirDeg": 0,
           "tempC": -10.8,
           "humidityPct": 94.7
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 0,
+          "gustKmh": 0,
+          "dirDeg": 0,
+          "tempC": -10.7,
+          "humidityPct": 94.8
         }
       ],
       "meta": {
@@ -44809,19 +44836,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_laengental": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 15.4,
-          "gustKmh": 42.3,
-          "dirDeg": 270.4,
-          "tempC": -7.9,
-          "humidityPct": 99
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -45154,6 +45172,15 @@
           "dirDeg": 295.5,
           "tempC": -7,
           "humidityPct": 99
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 18.9,
+          "gustKmh": 38.5,
+          "dirDeg": 295.7,
+          "tempC": -7.1,
+          "humidityPct": 99
         }
       ],
       "meta": {
@@ -45167,19 +45194,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_lampsenspitze": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 22.8,
-          "gustKmh": 55.7,
-          "dirDeg": 208.3,
-          "tempC": -8.8,
-          "humidityPct": 94.1
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -45476,6 +45494,15 @@
           "dirDeg": 248.2,
           "tempC": -7.6,
           "humidityPct": 95.8
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 37,
+          "gustKmh": 85.5,
+          "dirDeg": 248.3,
+          "tempC": -7.5,
+          "humidityPct": 95.8
         }
       ],
       "meta": {
@@ -45489,19 +45516,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_franz_senn_huette": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 15.9,
-          "gustKmh": 43.6,
-          "dirDeg": 334.5,
-          "tempC": -8.6,
-          "humidityPct": 96.5
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -45825,6 +45843,15 @@
           "dirDeg": 312.4,
           "tempC": -7.7,
           "humidityPct": 98.5
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 18.8,
+          "gustKmh": 57.6,
+          "dirDeg": 312.6,
+          "tempC": -7.6,
+          "humidityPct": 98.5
         }
       ],
       "meta": {
@@ -45838,19 +45865,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_nockwand": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 12,
-          "gustKmh": 45.7,
-          "dirDeg": 292.3,
-          "tempC": -9.3,
-          "humidityPct": 91.7
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -46183,6 +46201,15 @@
           "dirDeg": 254.1,
           "tempC": -8.8,
           "humidityPct": 90.8
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 17.4,
+          "gustKmh": 66.5,
+          "dirDeg": 255.3,
+          "tempC": -8.7,
+          "humidityPct": 91.7
         }
       ],
       "meta": {
@@ -46196,19 +46223,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_gallreideschrofen": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 6.9,
-          "gustKmh": 17.9,
-          "dirDeg": 310.7,
-          "tempC": -5.6,
-          "humidityPct": 94.3
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -46541,6 +46559,15 @@
           "dirDeg": 332.5,
           "tempC": -5.2,
           "humidityPct": 87.8
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 18.7,
+          "gustKmh": 45.6,
+          "dirDeg": 336.3,
+          "tempC": -4.9,
+          "humidityPct": 85.9
         }
       ],
       "meta": {
@@ -46554,19 +46581,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_elferspitze": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 8.2,
-          "gustKmh": 44.6,
-          "dirDeg": 355.9,
-          "tempC": -4.8,
-          "humidityPct": 77.2
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -46854,6 +46872,15 @@
           "dirDeg": 327.2,
           "tempC": -5.9,
           "humidityPct": 99.8
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 20.1,
+          "gustKmh": 60,
+          "dirDeg": 327.8,
+          "tempC": -5.8,
+          "humidityPct": 99.8
         }
       ],
       "meta": {
@@ -46867,19 +46894,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_schlickeralm": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 6.3,
-          "gustKmh": 32.6,
-          "dirDeg": 295.8,
-          "tempC": -3.1,
-          "humidityPct": 75.4
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -47203,6 +47221,15 @@
           "dirDeg": 220.5,
           "tempC": -2.6,
           "humidityPct": 76.9
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 15.9,
+          "gustKmh": 56,
+          "dirDeg": 222.5,
+          "tempC": -2.6,
+          "humidityPct": 77.7
         }
       ],
       "meta": {
@@ -47216,19 +47243,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_axamer_lizum": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 12.1,
-          "gustKmh": 42.2,
-          "dirDeg": 234.9,
-          "tempC": -4.4,
-          "humidityPct": 85.5
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -47570,6 +47588,15 @@
           "dirDeg": 236.2,
           "tempC": -3.9,
           "humidityPct": 91.2
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 39,
+          "gustKmh": 67.1,
+          "dirDeg": 236,
+          "tempC": -4,
+          "humidityPct": 96.6
         }
       ],
       "meta": {
@@ -47583,7 +47610,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_birgitzkoepfl": {
       "rows": [
@@ -47820,6 +47847,15 @@
           "dirDeg": 216.3,
           "tempC": -4.7,
           "humidityPct": 91.3
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 10.8,
+          "gustKmh": 38.5,
+          "dirDeg": 217.6,
+          "tempC": -3.4,
+          "humidityPct": 81.5
         }
       ],
       "meta": {
@@ -47833,7 +47869,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_seegrube": {
       "rows": [
@@ -47898,15 +47934,6 @@
     },
     "TIROL_sonntagskoepfl": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 15,
-          "gustKmh": 53.8,
-          "dirDeg": 281.1,
-          "tempC": -4.3,
-          "humidityPct": 88.3
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -48239,6 +48266,15 @@
           "dirDeg": 275.7,
           "tempC": -4.7,
           "humidityPct": 98.4
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 22.5,
+          "gustKmh": 60.2,
+          "dirDeg": 276.1,
+          "tempC": -4.7,
+          "humidityPct": 98.4
         }
       ],
       "meta": {
@@ -48252,19 +48288,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_laemmerbichlalm": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 29.3,
-          "gustKmh": 76.4,
-          "dirDeg": 178.5,
-          "tempC": -6.1,
-          "humidityPct": 99.6
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -48606,6 +48633,15 @@
           "dirDeg": 174.2,
           "tempC": -5.8,
           "humidityPct": 100
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 30.9,
+          "gustKmh": 64.1,
+          "dirDeg": 174.8,
+          "tempC": -5.7,
+          "humidityPct": 100
         }
       ],
       "meta": {
@@ -48619,7 +48655,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_tuxerjoch": {
       "rows": [
@@ -48865,6 +48901,15 @@
           "dirDeg": 213.1,
           "tempC": -6.3,
           "humidityPct": 99.6
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 13.3,
+          "gustKmh": 45.2,
+          "dirDeg": 212.8,
+          "tempC": -6.1,
+          "humidityPct": 99.6
         }
       ],
       "meta": {
@@ -48878,19 +48923,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_wandspitze": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.7,
-          "gustKmh": 29.4,
-          "dirDeg": 20.4,
-          "tempC": -6.5,
-          "humidityPct": 97.6
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -49232,6 +49268,15 @@
           "dirDeg": 274.3,
           "tempC": -6.2,
           "humidityPct": 98.3
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 12.8,
+          "gustKmh": 44.3,
+          "dirDeg": 275.8,
+          "tempC": -5.9,
+          "humidityPct": 97.5
         }
       ],
       "meta": {
@@ -49245,19 +49290,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_eselruecken": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.4,
-          "gustKmh": 21,
-          "dirDeg": 298.3,
-          "tempC": -9.8,
-          "humidityPct": 97.1
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -49563,6 +49599,15 @@
           "dirDeg": 164.6,
           "tempC": -9.7,
           "humidityPct": 97.9
+        },
+        {
+          "instantUTC": "2026-12-09T16:30:00.000Z",
+          "time": "17:30",
+          "avgKmh": 1,
+          "gustKmh": 71.2,
+          "dirDeg": 165.1,
+          "tempC": -9.6,
+          "humidityPct": 97.9
         }
       ],
       "meta": {
@@ -49576,19 +49621,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:20:00.000Z"
+      "lastValueUTC": "2026-12-09T16:30:00.000Z"
     },
     "TIROL_stveit_zischke": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.6,
-          "gustKmh": 17.6,
-          "dirDeg": 231,
-          "tempC": -5.4,
-          "humidityPct": 87.1
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -49930,6 +49966,15 @@
           "dirDeg": 1.4,
           "tempC": -6,
           "humidityPct": 80.6
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 19.9,
+          "gustKmh": 41.5,
+          "dirDeg": 2.9,
+          "tempC": -6.1,
+          "humidityPct": 83.9
         }
       ],
       "meta": {
@@ -49943,19 +49988,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_mosesgipfel": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 20.3,
-          "gustKmh": 33.7,
-          "dirDeg": 280.8,
-          "tempC": -4.3,
-          "humidityPct": 99.5
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -50279,6 +50315,15 @@
           "dirDeg": 284.3,
           "tempC": -5.5,
           "humidityPct": 99.4
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 26.1,
+          "gustKmh": 43,
+          "dirDeg": 284.6,
+          "tempC": -5.5,
+          "humidityPct": 99.4
         }
       ],
       "meta": {
@@ -50292,19 +50337,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_thurntaler": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 17.1,
-          "gustKmh": 35.2,
-          "dirDeg": 17.5,
-          "tempC": -3.9,
-          "humidityPct": 91.5
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -50619,6 +50655,15 @@
           "dirDeg": 30.6,
           "tempC": -5.2,
           "humidityPct": 82.8
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 17.6,
+          "gustKmh": 45.4,
+          "dirDeg": 31.6,
+          "tempC": -5.2,
+          "humidityPct": 84.2
         }
       ],
       "meta": {
@@ -50632,19 +50677,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TIROL_raucheggen": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 11.6,
-          "gustKmh": 22.9,
-          "dirDeg": 230.6,
-          "tempC": -3.9,
-          "humidityPct": 94.9
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -50986,6 +51022,15 @@
           "dirDeg": 240.5,
           "tempC": -5.4,
           "humidityPct": 99.3
+        },
+        {
+          "instantUTC": "2026-12-09T16:40:00.000Z",
+          "time": "17:40",
+          "avgKmh": 9.3,
+          "gustKmh": 23.7,
+          "dirDeg": 242.5,
+          "tempC": -5.4,
+          "humidityPct": 99.1
         }
       ],
       "meta": {
@@ -50999,7 +51044,7 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:40:00.000Z"
     },
     "TN_T0066": {
       "rows": [
@@ -51236,6 +51281,15 @@
           "dirDeg": 315,
           "tempC": -7.4,
           "humidityPct": 82
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 26.6,
+          "gustKmh": 45,
+          "dirDeg": 342,
+          "tempC": -7.3,
+          "humidityPct": 82
         }
       ],
       "meta": {
@@ -51249,7 +51303,7 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0415": {
       "rows": [
@@ -51736,6 +51790,15 @@
           "dirDeg": 317,
           "tempC": 1.5,
           "humidityPct": 68
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 2.2,
+          "gustKmh": 4,
+          "dirDeg": 299,
+          "tempC": 1.3,
+          "humidityPct": 70
         }
       ],
       "meta": {
@@ -51749,7 +51812,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0399": {
       "rows": [
@@ -51986,6 +52049,15 @@
           "dirDeg": null,
           "tempC": 2,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": 1.8,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -51999,7 +52071,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0418": {
       "rows": [
@@ -52486,6 +52558,15 @@
           "dirDeg": null,
           "tempC": 1.6,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": 1.3,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -52499,7 +52580,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0431": {
       "rows": [
@@ -52736,6 +52817,15 @@
           "dirDeg": null,
           "tempC": 2.2,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": 2.2,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -52749,7 +52839,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0367": {
       "rows": [
@@ -52986,6 +53076,15 @@
           "dirDeg": 15,
           "tempC": 1.2,
           "humidityPct": 75
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 1.1,
+          "gustKmh": 3.2,
+          "dirDeg": 240,
+          "tempC": 0.1,
+          "humidityPct": 78
         }
       ],
       "meta": {
@@ -52999,7 +53098,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0227": {
       "rows": [
@@ -53236,6 +53335,15 @@
           "dirDeg": null,
           "tempC": -0.7,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": -0.5,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -53249,7 +53357,7 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0229": {
       "rows": [
@@ -53736,6 +53844,15 @@
           "dirDeg": 75,
           "tempC": 1.5,
           "humidityPct": 66
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 2.9,
+          "gustKmh": 4.7,
+          "dirDeg": 68,
+          "tempC": 0.9,
+          "humidityPct": 69
         }
       ],
       "meta": {
@@ -53749,7 +53866,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0403": {
       "rows": [
@@ -53986,6 +54103,15 @@
           "dirDeg": 166,
           "tempC": -3.1,
           "humidityPct": 72
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 4.3,
+          "gustKmh": 7.6,
+          "dirDeg": 154,
+          "tempC": -3.7,
+          "humidityPct": 72
         }
       ],
       "meta": {
@@ -53999,7 +54125,7 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0015": {
       "rows": [
@@ -54236,6 +54362,15 @@
           "dirDeg": null,
           "tempC": 1.5,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": 1.4,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -54249,7 +54384,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0421": {
       "rows": [
@@ -54486,6 +54621,15 @@
           "dirDeg": 287,
           "tempC": 0.1,
           "humidityPct": 97
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": 0.4,
+          "gustKmh": 4.3,
+          "dirDeg": 332,
+          "tempC": -0.2,
+          "humidityPct": 97
         }
       ],
       "meta": {
@@ -54499,7 +54643,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0030": {
       "rows": [
@@ -54736,6 +54880,15 @@
           "dirDeg": null,
           "tempC": 1.2,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": 0.9,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -54749,7 +54902,7 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "TN_T0469": {
       "rows": [
@@ -54986,6 +55139,15 @@
           "dirDeg": null,
           "tempC": -0.2,
           "humidityPct": 77
+        },
+        {
+          "instantUTC": "2026-12-09T16:45:00.000Z",
+          "time": "17:45",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": -0.5,
+          "humidityPct": 79
         }
       ],
       "meta": {
@@ -54999,19 +55161,10 @@
         "intervalMin": 15,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:30:00.000Z"
+      "lastValueUTC": "2026-12-09T16:45:00.000Z"
     },
     "GS_11113": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.9,
-          "gustKmh": 5.4,
-          "dirDeg": 319,
-          "tempC": 1,
-          "humidityPct": 67
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -55380,15 +55533,6 @@
     "GS_11313": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 3.2,
-          "gustKmh": 8.3,
-          "dirDeg": 194,
-          "tempC": 1.1,
-          "humidityPct": 78
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 2.9,
@@ -55738,6 +55882,15 @@
           "dirDeg": 244,
           "tempC": 1.1,
           "humidityPct": 91
+        },
+        {
+          "instantUTC": "2026-12-09T16:50:00.000Z",
+          "time": "17:50",
+          "avgKmh": 4.3,
+          "gustKmh": 9.4,
+          "dirDeg": 191,
+          "tempC": 1.1,
+          "humidityPct": 90
         }
       ],
       "meta": {
@@ -55751,19 +55904,10 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:40:00.000Z"
+      "lastValueUTC": "2026-12-09T16:50:00.000Z"
     },
     "GS_11112": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 10.8,
-          "gustKmh": 27.7,
-          "dirDeg": 161,
-          "tempC": 2.5,
-          "humidityPct": 71
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -56132,15 +56276,6 @@
     "GS_11318": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 20.5,
-          "gustKmh": 39.6,
-          "dirDeg": 245,
-          "tempC": -11.7,
-          "humidityPct": 89
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 18,
@@ -56507,15 +56642,6 @@
     },
     "GS_11316": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 9,
-          "gustKmh": 18,
-          "dirDeg": 266,
-          "tempC": null,
-          "humidityPct": null
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -56884,15 +57010,6 @@
     "GS_11317": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 7.6,
-          "gustKmh": 11.5,
-          "dirDeg": 194,
-          "tempC": 2.8,
-          "humidityPct": 66
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 8.6,
@@ -57260,15 +57377,6 @@
     "GS_11115": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 1.4,
-          "gustKmh": 3.2,
-          "dirDeg": 347,
-          "tempC": 0.8,
-          "humidityPct": 82
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 3.2,
@@ -57618,6 +57726,15 @@
           "dirDeg": 6,
           "tempC": 2.5,
           "humidityPct": 89
+        },
+        {
+          "instantUTC": "2026-12-09T16:50:00.000Z",
+          "time": "17:50",
+          "avgKmh": 4.3,
+          "gustKmh": 11.2,
+          "dirDeg": 353,
+          "tempC": 2.6,
+          "humidityPct": 88
         }
       ],
       "meta": {
@@ -57631,19 +57748,10 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:40:00.000Z"
+      "lastValueUTC": "2026-12-09T16:50:00.000Z"
     },
     "GS_11309": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 1.8,
-          "gustKmh": 2.9,
-          "dirDeg": 94,
-          "tempC": 0,
-          "humidityPct": 89
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -58012,15 +58120,6 @@
     "GS_11119": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 4.3,
-          "gustKmh": 8.6,
-          "dirDeg": 42,
-          "tempC": 1.3,
-          "humidityPct": 82
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 3.2,
@@ -58387,15 +58486,6 @@
     },
     "GS_11324": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 10.8,
-          "gustKmh": 15.1,
-          "dirDeg": 236,
-          "tempC": 1,
-          "humidityPct": 73
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -58764,15 +58854,6 @@
     "GS_11129": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.2,
-          "gustKmh": 5,
-          "dirDeg": 312,
-          "tempC": 0.8,
-          "humidityPct": 72
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 2.2,
@@ -59139,15 +59220,6 @@
     },
     "GS_11329": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 9,
-          "gustKmh": 14.8,
-          "dirDeg": 128,
-          "tempC": 1.4,
-          "humidityPct": 72
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -59516,15 +59588,6 @@
     "GS_11126": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 23,
-          "gustKmh": 30.6,
-          "dirDeg": 307,
-          "tempC": -5.2,
-          "humidityPct": 90
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 27.7,
@@ -59874,6 +59937,15 @@
           "dirDeg": 307,
           "tempC": -4.9,
           "humidityPct": 95
+        },
+        {
+          "instantUTC": "2026-12-09T16:50:00.000Z",
+          "time": "17:50",
+          "avgKmh": 36.7,
+          "gustKmh": 46.1,
+          "dirDeg": 307,
+          "tempC": -4.8,
+          "humidityPct": 95
         }
       ],
       "meta": {
@@ -59887,19 +59959,10 @@
         "intervalMin": 10,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-09T16:40:00.000Z"
+      "lastValueUTC": "2026-12-09T16:50:00.000Z"
     },
     "GS_11123": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.9,
-          "gustKmh": 5.4,
-          "dirDeg": 219,
-          "tempC": 0.9,
-          "humidityPct": 78
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -60268,15 +60331,6 @@
     "GS_8989037": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.9,
-          "gustKmh": 5.4,
-          "dirDeg": 239,
-          "tempC": 1.3,
-          "humidityPct": 75
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 3.6,
@@ -60635,15 +60689,6 @@
     "GS_11121": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 3.6,
-          "gustKmh": 6.8,
-          "dirDeg": 284,
-          "tempC": 0.8,
-          "humidityPct": 82
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 4.3,
@@ -60993,6 +61038,15 @@
           "dirDeg": 169,
           "tempC": 0.9,
           "humidityPct": 89
+        },
+        {
+          "instantUTC": "2026-12-09T16:50:00.000Z",
+          "time": "17:50",
+          "avgKmh": 1.8,
+          "gustKmh": 5.4,
+          "dirDeg": 308,
+          "tempC": 1.1,
+          "humidityPct": 89
         }
       ],
       "meta": {
@@ -61006,19 +61060,10 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:40:00.000Z"
+      "lastValueUTC": "2026-12-09T16:50:00.000Z"
     },
     "GS_11320": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 3.6,
-          "gustKmh": 7.2,
-          "dirDeg": 259,
-          "tempC": 1.8,
-          "humidityPct": 78
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -61369,6 +61414,15 @@
           "dirDeg": 12,
           "tempC": 1.4,
           "humidityPct": 84
+        },
+        {
+          "instantUTC": "2026-12-09T16:50:00.000Z",
+          "time": "17:50",
+          "avgKmh": 2.5,
+          "gustKmh": 6.5,
+          "dirDeg": 9,
+          "tempC": 1.4,
+          "humidityPct": 84
         }
       ],
       "meta": {
@@ -61382,19 +61436,10 @@
         "intervalMin": 10,
         "type": "tal"
       },
-      "lastValueUTC": "2026-12-09T16:40:00.000Z"
+      "lastValueUTC": "2026-12-09T16:50:00.000Z"
     },
     "GS_11117": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 3.6,
-          "gustKmh": 8.6,
-          "dirDeg": 292,
-          "tempC": 2.1,
-          "humidityPct": 76
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -61763,15 +61808,6 @@
     "GS_11127": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 1.4,
-          "gustKmh": 3.6,
-          "dirDeg": 211,
-          "tempC": -1.8,
-          "humidityPct": 80
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 1.8,
@@ -62138,15 +62174,6 @@
     },
     "GS_11326": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 9.4,
-          "gustKmh": 16.9,
-          "dirDeg": 258,
-          "tempC": 0.1,
-          "humidityPct": 74
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -62515,15 +62542,6 @@
     "GS_11250": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.9,
-          "gustKmh": 5,
-          "dirDeg": 1,
-          "tempC": -0.9,
-          "humidityPct": 83
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 2.2,
@@ -62890,15 +62908,6 @@
     },
     "GS_11330": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 5.4,
-          "gustKmh": 7.2,
-          "dirDeg": 247,
-          "tempC": 0.8,
-          "humidityPct": 91
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -63267,15 +63276,6 @@
     "GS_11136": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 1.8,
-          "gustKmh": 6.5,
-          "dirDeg": 81,
-          "tempC": 0.2,
-          "humidityPct": 88
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 2.9,
@@ -63642,15 +63642,6 @@
     },
     "GS_11073": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 4.3,
-          "gustKmh": 8.6,
-          "dirDeg": 235,
-          "tempC": 0.6,
-          "humidityPct": 94
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -64019,15 +64010,6 @@
     "GS_11252": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 2.5,
-          "gustKmh": 5,
-          "dirDeg": 266,
-          "tempC": 4.2,
-          "humidityPct": 69
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 3.6,
@@ -64385,15 +64367,6 @@
     },
     "GS_11300": {
       "rows": [
-        {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 1.4,
-          "gustKmh": 4,
-          "dirDeg": 249,
-          "tempC": 0.7,
-          "humidityPct": 86
-        },
         {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
@@ -64762,15 +64735,6 @@
     "GS_11201": {
       "rows": [
         {
-          "instantUTC": "2026-12-09T10:10:00.000Z",
-          "time": "11:10",
-          "avgKmh": 6.1,
-          "gustKmh": 10.8,
-          "dirDeg": 260,
-          "tempC": 3,
-          "humidityPct": 66
-        },
-        {
           "instantUTC": "2026-12-09T10:20:00.000Z",
           "time": "11:20",
           "avgKmh": 7.9,
@@ -65136,5 +65100,5 @@
       "lastValueUTC": "2026-12-09T16:40:00.000Z"
     }
   },
-  "generatedAt": "09.12.2026, 17:47"
+  "generatedAt": "09.12.2026, 17:52"
 }
