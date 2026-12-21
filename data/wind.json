@@ -22998,12 +22998,6 @@
     "24170WS": {
       "rows": [
         {
-          "instantUTC": "2026-12-21T04:51:48.913Z",
-          "time": "05:51",
-          "avgKmh": null,
-          "gustKmh": null
-        },
-        {
           "instantUTC": "2026-12-21T04:56:39.193Z",
           "time": "05:56",
           "avgKmh": null,
@@ -23236,9 +23230,15 @@
           "time": "09:02",
           "avgKmh": null,
           "gustKmh": null
+        },
+        {
+          "instantUTC": "2026-12-21T08:06:44.168Z",
+          "time": "09:06",
+          "avgKmh": null,
+          "gustKmh": null
         }
       ],
-      "lastValueUTC": "2026-12-21T08:02:27.610Z"
+      "lastValueUTC": "2026-12-21T08:06:44.168Z"
     },
     "15050WS": {
       "rows": [
@@ -29083,12 +29083,6 @@
     "42830SF": {
       "rows": [
         {
-          "instantUTC": "2026-12-21T04:51:54.862Z",
-          "time": "05:51",
-          "avgKmh": null,
-          "gustKmh": null
-        },
-        {
           "instantUTC": "2026-12-21T04:56:45.142Z",
           "time": "05:56",
           "avgKmh": null,
@@ -29321,9 +29315,15 @@
           "time": "09:02",
           "avgKmh": null,
           "gustKmh": null
+        },
+        {
+          "instantUTC": "2026-12-21T08:06:50.118Z",
+          "time": "09:06",
+          "avgKmh": null,
+          "gustKmh": null
         }
       ],
-      "lastValueUTC": "2026-12-21T08:02:33.560Z"
+      "lastValueUTC": "2026-12-21T08:06:50.118Z"
     },
     "50400WS": {
       "rows": [
@@ -36684,6 +36684,15 @@
           "dirDeg": 13.6,
           "tempC": -10.4,
           "humidityPct": 100
+        },
+        {
+          "instantUTC": "2026-12-21T08:00:00.000Z",
+          "time": "09:00",
+          "avgKmh": 3.8,
+          "gustKmh": 4.7,
+          "dirDeg": 14.1,
+          "tempC": -10.4,
+          "humidityPct": 100
         }
       ],
       "meta": {
@@ -36697,7 +36706,7 @@
         "intervalMin": 30,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-21T07:30:00.000Z"
+      "lastValueUTC": "2026-12-21T08:00:00.000Z"
     },
     "MCH_SCU": {
       "rows": [
@@ -37301,6 +37310,15 @@
           "dirDeg": 290,
           "tempC": -7.3,
           "humidityPct": null
+        },
+        {
+          "instantUTC": "2026-12-21T08:00:00.000Z",
+          "time": "09:00",
+          "avgKmh": 5.4,
+          "gustKmh": 16.9,
+          "dirDeg": 339,
+          "tempC": -7.3,
+          "humidityPct": null
         }
       ],
       "meta": {
@@ -37314,7 +37332,7 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-21T07:45:00.000Z"
+      "lastValueUTC": "2026-12-21T08:00:00.000Z"
     },
     "MCH_NAS": {
       "rows": [
@@ -50999,6 +51017,15 @@
           "dirDeg": null,
           "tempC": -9.5,
           "humidityPct": 95
+        },
+        {
+          "instantUTC": "2026-12-21T08:00:00.000Z",
+          "time": "09:00",
+          "avgKmh": null,
+          "gustKmh": null,
+          "dirDeg": null,
+          "tempC": -9.8,
+          "humidityPct": 95
         }
       ],
       "meta": {
@@ -51012,7 +51039,7 @@
         "intervalMin": 15,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-21T07:45:00.000Z"
+      "lastValueUTC": "2026-12-21T08:00:00.000Z"
     },
     "TN_T0415": {
       "rows": [
@@ -64818,5 +64845,5 @@
       "lastValueUTC": "2026-12-21T08:00:00.000Z"
     }
   },
-  "generatedAt": "21.12.2026, 09:02"
+  "generatedAt": "21.12.2026, 09:06"
 }
