@@ -1259,7 +1259,7 @@
       "ok": true
     }
   },
-  "generatedAt": "22.12.2026, 18:47",
+  "generatedAt": "22.12.2026, 18:55",
   "eyrsLandeck": {
     "leftLabel": "Eyrs",
     "rightLabel": "Landeck",
@@ -2525,19 +2525,6 @@
     "rightLabel": "Jenbach",
     "rows": [
       {
-        "instantUTC": "2026-12-22T01:40:00.000Z",
-        "datumLeft": "22.12.2026",
-        "zeitLeft": "02:40",
-        "wertLeft": 1009.1,
-        "datumRight": "22.12.2026",
-        "zeitRight": "02:50",
-        "wertRight": 1009.2,
-        "delta": -0.1,
-        "qnhLeft": 1006,
-        "qnhRight": 1007.5,
-        "deltaQnh": -1.5
-      },
-      {
         "instantUTC": "2026-12-22T01:50:00.000Z",
         "datumLeft": "22.12.2026",
         "zeitLeft": "02:50",
@@ -3771,11 +3758,24 @@
         "qnhLeft": 1010.8,
         "qnhRight": 1013,
         "deltaQnh": -2.2
+      },
+      {
+        "instantUTC": "2026-12-22T17:40:00.000Z",
+        "datumLeft": "22.12.2026",
+        "zeitLeft": "18:40",
+        "wertLeft": 1014.6,
+        "datumRight": "22.12.2026",
+        "zeitRight": "18:50",
+        "wertRight": 1015.5,
+        "delta": -0.9,
+        "qnhLeft": 1011.2,
+        "qnhRight": 1013.3,
+        "deltaQnh": -2.1
       }
     ],
     "qnhCheck": {
-      "instantUTC": "2026-12-22T17:30:00.000Z",
-      "diffHpa": -0.55,
+      "instantUTC": "2026-12-22T17:40:00.000Z",
+      "diffHpa": -0.51,
       "limitHpa": 0.3,
       "ok": false
     }
