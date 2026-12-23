@@ -29083,12 +29083,6 @@
     "42830SF": {
       "rows": [
         {
-          "instantUTC": "2026-12-23T07:52:02.905Z",
-          "time": "08:52",
-          "avgKmh": null,
-          "gustKmh": null
-        },
-        {
           "instantUTC": "2026-12-23T07:56:47.221Z",
           "time": "08:56",
           "avgKmh": null,
@@ -29321,9 +29315,15 @@
           "time": "12:02",
           "avgKmh": null,
           "gustKmh": null
+        },
+        {
+          "instantUTC": "2026-12-23T11:07:02.456Z",
+          "time": "12:07",
+          "avgKmh": null,
+          "gustKmh": null
         }
       ],
-      "lastValueUTC": "2026-12-23T11:02:39.767Z"
+      "lastValueUTC": "2026-12-23T11:07:02.456Z"
     },
     "50400WS": {
       "rows": [
@@ -36159,6 +36159,15 @@
           "dirDeg": 17.8,
           "tempC": -9.7,
           "humidityPct": 100
+        },
+        {
+          "instantUTC": "2026-12-23T11:00:00.000Z",
+          "time": "12:00",
+          "avgKmh": 1.3,
+          "gustKmh": 4.2,
+          "dirDeg": 12.8,
+          "tempC": -9.8,
+          "humidityPct": 100
         }
       ],
       "meta": {
@@ -36172,7 +36181,7 @@
         "intervalMin": 30,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-23T10:30:00.000Z"
+      "lastValueUTC": "2026-12-23T11:00:00.000Z"
     },
     "TN_T0372": {
       "rows": [
@@ -37801,6 +37810,15 @@
           "dirDeg": 314.4,
           "tempC": -7.8,
           "humidityPct": 100
+        },
+        {
+          "instantUTC": "2026-12-23T11:00:00.000Z",
+          "time": "12:00",
+          "avgKmh": 15.5,
+          "gustKmh": 26.2,
+          "dirDeg": 325.6,
+          "tempC": -7.6,
+          "humidityPct": 100
         }
       ],
       "meta": {
@@ -37814,7 +37832,7 @@
         "intervalMin": 30,
         "type": "berg"
       },
-      "lastValueUTC": "2026-12-23T10:30:00.000Z"
+      "lastValueUTC": "2026-12-23T11:00:00.000Z"
     },
     "TN_T0076": {
       "rows": [
@@ -65304,5 +65322,5 @@
       "lastValueUTC": "2026-12-23T11:00:00.000Z"
     }
   },
-  "generatedAt": "23.12.2026, 12:02"
+  "generatedAt": "23.12.2026, 12:07"
 }
