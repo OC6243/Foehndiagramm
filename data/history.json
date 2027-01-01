@@ -4,19 +4,6 @@
     "rightLabel": "Innsbruck",
     "rows": [
       {
-        "instantUTC": "2027-01-01T05:30:00.000Z",
-        "datumLeft": "01.01.2027",
-        "zeitLeft": "06:30",
-        "wertLeft": 1010.9,
-        "datumRight": "01.01.2027",
-        "zeitRight": "06:40",
-        "wertRight": 1011.7,
-        "delta": -0.8,
-        "qnhLeft": 1009.3,
-        "qnhRight": 1008.5,
-        "deltaQnh": 0.8
-      },
-      {
         "instantUTC": "2027-01-01T05:40:00.000Z",
         "datumLeft": "01.01.2027",
         "zeitLeft": "06:40",
@@ -1250,33 +1237,33 @@
         "qnhLeft": 997.9,
         "qnhRight": 990.6,
         "deltaQnh": 7.3
+      },
+      {
+        "instantUTC": "2027-01-01T21:30:00.000Z",
+        "datumLeft": "01.01.2027",
+        "zeitLeft": "22:30",
+        "wertLeft": 999,
+        "datumRight": "01.01.2027",
+        "zeitRight": "22:40",
+        "wertRight": 992.8,
+        "delta": 6.2,
+        "qnhLeft": 997.9,
+        "qnhRight": 990.6,
+        "deltaQnh": 7.3
       }
     ],
     "qnhCheck": {
-      "instantUTC": "2027-01-01T21:20:00.000Z",
+      "instantUTC": "2027-01-01T21:30:00.000Z",
       "diffHpa": 0.04,
       "limitHpa": 0.3,
       "ok": true
     }
   },
-  "generatedAt": "01.01.2027, 22:36",
+  "generatedAt": "01.01.2027, 22:42",
   "eyrsLandeck": {
     "leftLabel": "Eyrs",
     "rightLabel": "Landeck",
     "rows": [
-      {
-        "instantUTC": "2027-01-01T05:30:00.000Z",
-        "datumLeft": "01.01.2027",
-        "zeitLeft": "06:30",
-        "wertLeft": 1013.7,
-        "datumRight": "01.01.2027",
-        "zeitRight": "06:40",
-        "wertRight": 1011.9,
-        "delta": 1.8,
-        "qnhLeft": 1007.3,
-        "qnhRight": 1008.4,
-        "deltaQnh": -1.1
-      },
       {
         "instantUTC": "2027-01-01T05:40:00.000Z",
         "datumLeft": "01.01.2027",
@@ -2511,10 +2498,23 @@
         "qnhLeft": 995.4,
         "qnhRight": 990,
         "deltaQnh": 5.4
+      },
+      {
+        "instantUTC": "2027-01-01T21:30:00.000Z",
+        "datumLeft": "01.01.2027",
+        "zeitLeft": "22:30",
+        "wertLeft": 999.9,
+        "datumRight": "01.01.2027",
+        "zeitRight": "22:30",
+        "wertRight": 990.9,
+        "delta": 9,
+        "qnhLeft": 995.5,
+        "qnhRight": 990,
+        "deltaQnh": 5.5
       }
     ],
     "qnhCheck": {
-      "instantUTC": "2027-01-01T21:20:00.000Z",
+      "instantUTC": "2027-01-01T21:30:00.000Z",
       "diffHpa": 0.04,
       "limitHpa": 0.3,
       "ok": true
@@ -2524,19 +2524,6 @@
     "leftLabel": "Bruneck",
     "rightLabel": "Jenbach",
     "rows": [
-      {
-        "instantUTC": "2027-01-01T05:30:00.000Z",
-        "datumLeft": "01.01.2027",
-        "zeitLeft": "06:30",
-        "wertLeft": 1015,
-        "datumRight": "01.01.2027",
-        "zeitRight": "06:40",
-        "wertRight": 1011.8,
-        "delta": 3.2,
-        "qnhLeft": 1008.9,
-        "qnhRight": 1009.1,
-        "deltaQnh": -0.2
-      },
       {
         "instantUTC": "2027-01-01T05:40:00.000Z",
         "datumLeft": "01.01.2027",
@@ -3771,10 +3758,23 @@
         "qnhLeft": 996.3,
         "qnhRight": 990,
         "deltaQnh": 6.3
+      },
+      {
+        "instantUTC": "2027-01-01T21:30:00.000Z",
+        "datumLeft": "01.01.2027",
+        "zeitLeft": "22:30",
+        "wertLeft": 1000.7,
+        "datumRight": "01.01.2027",
+        "zeitRight": "22:30",
+        "wertRight": 990.3,
+        "delta": 10.4,
+        "qnhLeft": 996.2,
+        "qnhRight": 990,
+        "deltaQnh": 6.2
       }
     ],
     "qnhCheck": {
-      "instantUTC": "2027-01-01T21:20:00.000Z",
+      "instantUTC": "2027-01-01T21:30:00.000Z",
       "diffHpa": -0.44,
       "limitHpa": 0.3,
       "ok": false
@@ -3784,19 +3784,6 @@
     "leftLabel": "Bruneck",
     "rightLabel": "Lienz",
     "rows": [
-      {
-        "instantUTC": "2027-01-01T05:30:00.000Z",
-        "datumLeft": "01.01.2027",
-        "zeitLeft": "06:30",
-        "wertLeft": 1015,
-        "datumRight": "01.01.2027",
-        "zeitRight": "06:40",
-        "wertRight": 1013.3,
-        "delta": 1.7,
-        "qnhLeft": 1008.9,
-        "qnhRight": 1009.5,
-        "deltaQnh": -0.6
-      },
       {
         "instantUTC": "2027-01-01T05:40:00.000Z",
         "datumLeft": "01.01.2027",
@@ -5031,10 +5018,23 @@
         "qnhLeft": 996.3,
         "qnhRight": 996.9,
         "deltaQnh": -0.6
+      },
+      {
+        "instantUTC": "2027-01-01T21:30:00.000Z",
+        "datumLeft": "01.01.2027",
+        "zeitLeft": "22:30",
+        "wertLeft": 1000.7,
+        "datumRight": "01.01.2027",
+        "zeitRight": "22:30",
+        "wertRight": 1000.3,
+        "delta": 0.4,
+        "qnhLeft": 996.2,
+        "qnhRight": 996.9,
+        "deltaQnh": -0.7
       }
     ],
     "qnhCheck": {
-      "instantUTC": "2027-01-01T21:20:00.000Z",
+      "instantUTC": "2027-01-01T21:30:00.000Z",
       "diffHpa": -0.04,
       "limitHpa": 0.3,
       "ok": true
